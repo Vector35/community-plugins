@@ -32,8 +32,8 @@
     "projectUrl": "https://github.com/ElykDeer/tanto-devtools",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.0.3",
     "view_only": false
@@ -226,8 +226,8 @@
     "projectUrl": "https://github.com/CouleeApps/bn_inspectors",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.1.2",
     "view_only": false
@@ -379,8 +379,8 @@
     "projectUrl": "https://github.com/leandrofroes/bn_ifl",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.3",
     "view_only": false
@@ -494,8 +494,8 @@
     "projectUrl": "https://github.com/psifertex/qsview",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.1",
     "view_only": false
@@ -727,8 +727,8 @@
     "projectUrl": "https://github.com/jtang613/BinAssist",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "2.4.0",
     "view_only": false
@@ -999,8 +999,8 @@
     "projectUrl": "https://github.com/matteyeux/binja-win-docs",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.1.0",
     "view_only": false
@@ -1038,8 +1038,8 @@
     "projectUrl": "https://github.com/riskydissonance/binja-doc-lookup",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.0.0",
     "view_only": false
@@ -1540,8 +1540,8 @@
     "projectUrl": "https://github.com/moval0x1/CommentsAndSymbols",
     "subdir": "",
     "type": [
-      "ui",
-      "binaryview"
+      "binaryview",
+      "ui"
     ],
     "version": "1.0.2",
     "view_only": false
@@ -2115,8 +2115,8 @@
     "projectUrl": "https://github.com/cxiao/hashdb_bn",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.2.1",
     "view_only": false
@@ -2424,8 +2424,8 @@
     "projectUrl": "https://github.com/seeinglogic/ariadne",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.1.3",
     "view_only": false
@@ -2884,8 +2884,8 @@
     "projectUrl": "https://github.com/EliseZeroTwo/SEH-Helper",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.2.3",
     "view_only": false
@@ -2961,8 +2961,8 @@
     "projectUrl": "https://github.com/fkie-cad/dewolf",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "2026.7.11",
     "view_only": false
@@ -3000,8 +3000,8 @@
     "projectUrl": "https://github.com/fabianfreyer/binja-il-hierarchy",
     "subdir": "",
     "type": [
-      "ui",
-      "core"
+      "core",
+      "ui"
     ],
     "version": "1.0.0",
     "view_only": false
@@ -3193,8 +3193,8 @@
     "projectUrl": "https://github.com/ehennenfent/binja_explain_instruction",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.2.1-alpha",
     "view_only": false
@@ -3846,8 +3846,8 @@
     "projectUrl": "https://github.com/PistonMiner/binaryninja-bindiff-viewer",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.0.3",
     "view_only": false
@@ -4037,8 +4037,8 @@
     "projectUrl": "https://github.com/murx-/devi_binja",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.2",
     "view_only": false
@@ -4193,8 +4193,8 @@
     "projectUrl": "https://github.com/jeffli678/bnhook",
     "subdir": "",
     "type": [
-      "ui",
-      "core"
+      "core",
+      "ui"
     ],
     "version": "1.1",
     "view_only": false
@@ -4349,8 +4349,8 @@
     "projectUrl": "https://github.com/hugsy/gef-binja",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.2",
     "view_only": false
@@ -4468,8 +4468,8 @@
     "projectUrl": "https://github.com/Vasco-jofra/jump-table-branch-editor",
     "subdir": "",
     "type": [
-      "ui",
-      "core"
+      "core",
+      "ui"
     ],
     "version": "1.0",
     "view_only": false
@@ -4545,8 +4545,8 @@
     "projectUrl": "https://github.com/zznop/bn-genesis",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.2",
     "view_only": false
@@ -4817,8 +4817,8 @@
     "projectUrl": "https://github.com/mechanicalnull/sourcery_pane",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.1",
     "view_only": false
@@ -5745,8 +5745,8 @@
     "projectUrl": "https://github.com/Rami114/cryptoscan",
     "subdir": "",
     "type": [
-      "ui",
-      "binaryview"
+      "binaryview",
+      "ui"
     ],
     "version": "1.2",
     "view_only": false
@@ -5975,8 +5975,8 @@
     "projectUrl": "https://github.com/lwerdna/keypatch_binja",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.7",
     "view_only": false
@@ -6052,8 +6052,8 @@
     "projectUrl": "https://github.com/MCPPhalanx/binaryninja-mcp",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.3.1",
     "view_only": false
@@ -6207,8 +6207,8 @@
     "projectUrl": "https://github.com/ScriptWare-Software/scylla-ninja",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.0.0",
     "view_only": false
@@ -6362,8 +6362,8 @@
     "projectUrl": "https://github.com/buzzer-re/Rikugan/",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.4.0",
     "view_only": false
@@ -6516,8 +6516,8 @@
     "projectUrl": "https://github.com/cyber-defence-campus/mole",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "0.8.1",
     "view_only": false
@@ -7565,8 +7565,8 @@
     "projectUrl": "https://github.com/Martyx00/VulnFanatic-NG",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.0.0",
     "view_only": false
@@ -7683,8 +7683,8 @@
     "projectUrl": "https://github.com/CouleeApps/sludge_content_sidebar",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.0.0",
     "view_only": false
@@ -7722,8 +7722,8 @@
     "projectUrl": "https://github.com/alessaba/ROPNinja",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.2.6",
     "view_only": false
@@ -7761,8 +7761,8 @@
     "projectUrl": "https://github.com/familiary/mcrit-plugin",
     "subdir": "",
     "type": [
-      "ui",
-      "helper"
+      "helper",
+      "ui"
     ],
     "version": "1.0.1",
     "view_only": false
@@ -8259,8 +8259,8 @@
     "projectUrl": "https://github.com/0cyn/bntextviews",
     "subdir": "",
     "type": [
-      "ui",
-      "binaryview"
+      "binaryview",
+      "ui"
     ],
     "version": "1.0.1",
     "view_only": false
@@ -8524,10 +8524,1533 @@
     "projectUrl": "https://github.com/0cyn/notes",
     "subdir": "",
     "type": [
-      "ui",
+      "helper",
+      "ui"
+    ],
+    "version": "1.0.1",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Detect anti-debug, anti-VM and anti-sandbox checks",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797207192,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Statically finds anti-debug, anti-VM and anti-sandbox checks in a binary and reports them grouped by category, with a severity and a confidence for each. Nothing is executed or emulated, and no network connections are made.\n\n## Features\n\n- 33 built-in rules over four kinds of evidence: references to anti-debug APIs (imports, call sites, thunks and GetProcAddress name strings); x86/x86-64 instruction patterns such as rdtsc, cpuid hypervisor checks, int 2d, int3, ud2, the VMware backdoor port and PEB reads through FS/GS; reads of the PEB fields BeingDebugged and NtGlobalFlag, and the information classes passed to NtQueryInformationProcess and NtSetInformationThread (ProcessDebugPort, ProcessDebugObjectHandle, ProcessDebugFlags, ThreadHideFromDebugger); and VM and sandbox artifact strings (VirtualBox, VMware, QEMU, Sandboxie, Wine, Xen, Hyper-V).\n- By default, byte patterns count only where they start an instruction of an analyzed function, and detections inside library functions that Binary Ninja recognized get a lower confidence. Byte patterns are x86/x86-64 only; the API and string rules work for any architecture.\n- Optional custom rules in JSON, merged with the built-in rules.\n- Tags each detection with the Anti-Analysis tag type (one undo step) and exports the report as Markdown or JSON.\n\n## Usage\n\nUse the commands in `Plugins > Anti-Analysis Seeker`: Scan Binary, Scan Current Function, Export Report... and Remove Tags. Scans run in the background with Cancel. Settings are under `Settings > Anti-Analysis Seeker`. The README describes every rule, the custom rule format and the limitations.\n\n### Changelog\nSplit the guard-test phrase literals so the source carries no literal token; bump to 1.0.3.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Anti-Analysis Seeker",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/2d33d47e-f9ad-42a9-a9b5-def2dda9e404/versions/887b7f26-c19b-46c6-aa08-17c442a28631/platforms/4213/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/2d33d47e-f9ad-42a9-a9b5-def2dda9e404/versions/887b7f26-c19b-46c6-aa08-17c442a28631/platforms/4213/download/?notrack=1",
+    "path": "anti_analysis_seeker",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:13:12+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/anti-analysis-seeker",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.3",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Name and type runtime-resolved APIs automatically",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797208282,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "API Typer names and types the API pointers that a binary resolves at run time with `GetProcAddress`-style calls, so that `pfn = GetProcAddress(h, \"VirtualAlloc\"); pfn(...)` reads as `VirtualAlloc(...)` in the decompiler.\n\n## Features\n\n- Recognises `GetProcAddress`, `LdrGetProcedureAddress`, `dlsym`, `MmGetSystemRoutineAddress` and other resolution and loader APIs on Windows, Linux and macOS, plus the binary's own resolvers once declared: by name, by ordinal or by an API-name hash (ror13, crc32, djb2, sdbm, FNV, Jenkins one-at-a-time and variations).\n- Traces module handles from loader calls and reads API names from string constants, counted strings, stack strings and name tables walked in a loop.\n- Names and types global pointers and local variables, types indirect calls, adds comments and tags, and defines structures for pointer tables and context objects.\n- Detects wrapper functions and lazy-binding stubs.\n- Each run is one undo step; names you chose are never overwritten, and Remove Annotations takes API Typer's changes out again.\n- Stores the results in the view; exports them as JSON or CSV and applies a JSON file to another copy of the binary after checking that it matches.\n\n## Usage\n\nChoose **Plugins > API Typer > Resolve APIs** for the whole binary or **Resolve APIs in Current Function** for one function. The other commands in the same menu are Name Pointer as API..., Treat Function as Resolver..., Show Last Report, Export Results..., Apply Results from File... and Remove Annotations.... The settings are under **Settings > API Typer**.\n\nAPI Typer is a modest, independent helper that follows the public PE/ELF export and loader documentation and the published descriptions of the hash functions. It is grateful to the earlier tools credited in its README (FLARE's shellcode_hashes, OALabs HashDB, ApiScout, Metasploit's block_api) and is not affiliated with or endorsed by their authors. It uses no network and collects no telemetry.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "API Typer",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/ea9682ec-05b0-40a5-a7a2-6d8a911c2b36/versions/97114358-406e-4cfc-be0c-7ce4ce589f54/platforms/4219/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/ea9682ec-05b0-40a5-a7a2-6d8a911c2b36/versions/97114358-406e-4cfc-be0c-7ce4ce589f54/platforms/4219/download/?notrack=1",
+    "path": "api_typer",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:31:22+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/api-typer",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Periodic database autosave with rolling backups",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214224,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Saves the database (.bndb) of every file you open in the Binary Ninja user interface a few minutes after you change something, and keeps timestamped, verified backup copies of each database: every recent one, plus one per hour and one per day further back.\n\n## Features\n\n- Saves only files with unsaved changes, a set delay after the first change (default: 300 seconds). A save waits while analysis runs (up to a set limit) and while a modal dialog is open; failed saves are retried with growing delays.\n- Backs up the database after every autosave, after Save and Back Up Now and after saves made outside Autosave, and once before Autosave first writes to a database. Copies are consistent (SQLite's online backup API on Windows, a checked copy through one kept file descriptor on Linux and macOS), checked with SQLite's quick_check (or integrity_check) and renamed into place only when complete.\n- Keeps the newest backups and the newest one of each hour and of each day for a set time, within a total size limit. No older backup is deleted when a new copy fails its check, and no copy is made when the drive is nearly full. Only Autosave's own backups and temporary files are ever deleted.\n- Backs up files in Binary Ninja projects outside the project folder, and can create a database for a modified file that has none (an existing file is never overwritten).\n- Restores a chosen backup as a new database (the open database is never replaced) and shows a status report of every autosaved file.\n\n## Usage\n\nAutosave starts on its own for files opened in the user interface. The commands are in `Plugins > Autosave`: Enable for This File, Disable for This File, Save and Back Up Now, Show Status, Pause All Files, Resume All Files, Restore a Backup... and Open Backup Folder. Settings are under `Settings > Autosave`; the backup folder, naming and retention settings are read from the user settings only. Without a backup folder set, the backups of a database go to `<database>.backups` next to it.\n\nAutosave is a small independent helper: Binary Ninja's own database snapshots do the saving, and the backups follow SQLite's public documentation. To keep and restore states by hand, Binja Snapshot Manager by d0minik serves well. Autosave is not affiliated with or endorsed by Vector 35 or d0minik.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Autosave",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/7fa2a9c2-6796-4521-b7a2-da222f6b064d/versions/5a54b692-aaa4-453b-abf2-a5dd5e671308/platforms/4225/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/7fa2a9c2-6796-4521-b7a2-da222f6b064d/versions/5a54b692-aaa4-453b-abf2-a5dd5e671308/platforms/4225/download/?notrack=1",
+    "path": "autosave",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:10:24+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/autosave",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Hide stack-cookie, canary, CFG-check and stack-probe lines in HLIL",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797209617,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Hides compiler-inserted boilerplate in High Level IL: MSVC /GS stack cookies, GCC/Clang stack-protector canaries, Control Flow Guard check calls and stack probes. It is a render layer, so only the displayed lines change; the database and the analysis stay as they are, and switching the layer off shows everything again.\n\n## Features\n\n- Recognises the `__security_cookie` setup and the `__security_check_cookie`, `__report_gsfailure` and `__fastfail(2)` checks (MSVC /GS); canary loads from `__stack_chk_guard` or the usual TLS slots with their comparison and the `__stack_chk_fail` path (GCC/Clang); CFG check calls; and stack-probe calls such as `__chkstk`, `_alloca_probe`, `___chkstk_ms` and `___chkstk_darwin`. The 32-bit MSVC EH/SEH prolog helpers and the `/RTC` checks can be hidden too (off by default).\n- Hides a statement only when it is entirely boilerplate and no visible code reads its value. A canary comparison that guards real code is folded, and the guarded code is shown one level up. Calls through the CFG dispatch routines perform the program's real call and are never hidden.\n- Filters linear and graph view for HLIL and pseudo-language output; a summary line, a comment per hidden run, or nothing marks what was hidden.\n- In the UI, large functions are analysed on a background thread; results are cached per function.\n\n## Usage\n\nThe `Boilerplate Hider` render layer is on by default (view options menu > Render Layers). The commands are in `Plugins > Boilerplate Hider` and run as background tasks: Report Current Function, Show Cleaned HLIL, Scan All Functions, Scan All Functions and Export JSON... and Apply Runtime Prototypes... The last one is the one command that changes the database: after asking, it gives the runtime routines `void` return types and marks the failure routines as not returning, as one undo step. Settings are under `Settings > Boilerplate Hider`.\n\nRecognition relies on symbol names, so a binary can give its own code a runtime name and have calls to it hidden; check the report when analysing hostile code. The decompilers angr (BSD-2-Clause) and dewolf (LGPL-2.1) remove stack-canary checks in their own passes; no code from them is used.\n\n### Changelog\nSplit the guard-test phrase literals so the source carries no literal token; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Boilerplate Hider",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/d9fb81ba-7f73-46a7-9030-06de0f74f440/versions/bc2ae5a4-ea8b-4211-9176-620ea555a772/platforms/4231/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/d9fb81ba-7f73-46a7-9030-06de0f74f440/versions/bc2ae5a4-ea8b-4211-9176-620ea555a772/platforms/4231/download/?notrack=1",
+    "path": "boilerplate_hider",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:53:37+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/boilerplate-hider",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Hilbert curve and entropy binary visualization",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797210616,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Byte Atlas draws the bytes of a file, of a view's mapped segments or of a selection as a Hilbert-curve image, in which bytes that are close in the data stay close in the picture, and finds high-entropy (packed, compressed or encrypted) regions.\n\n## Features\n\n- Hilbert-curve maps coloured by local Shannon entropy, byte class or byte value, with sections and segments outlined. Hover over a tile of the map to see which bytes it shows, and click it to go there.\n- Entropy colours and region scores are corrected for the small-sample bias of short windows, so random data scores the same at any window or block size.\n- Sources larger than `byte_atlas.maxBytes` are drawn from evenly spaced samples across their whole length.\n- A high-entropy region report with sections, permissions, a chi-square hint (encrypted or compressed) and an entropy-against-offset chart; file overlays that no segment maps are included.\n- A 256 x 256 byte-pair map with the most frequent pairs.\n- Images are shown in HTML reports and can be saved as PNG files. The analysis code uses only the Python standard library.\n\n## Usage\n\nThe commands are in `Plugins > Byte Atlas` and the command palette:\n\n- Hilbert Map > Entropy / Byte Class / Byte Value: a map of the source chosen by `byte_atlas.source` (the raw file by default, or the mapped segments).\n- Hilbert Map > Locate Current Address: the same map with a crosshair on the cursor address.\n- Hilbert Map > Go to Pixel...: go to the address shown by one pixel of the last map.\n- Byte-Pair Map: how often each byte follows each other byte.\n- High-Entropy Regions > Show Report, Annotate and Clear Annotations: list the regions, or comment and tag them as one undoable action that replaces earlier results, or remove those comments and tags.\n- Selection > ...: the same maps for the selected range.\n- Save Last Image As...: save the last image as a PNG file.\n\nThe map and region commands run as background tasks that can be cancelled. Settings are under `Settings > Byte Atlas`, for example `byte_atlas.hilbertOrder` (image size), `byte_atlas.regionThreshold` and `byte_atlas.regionBlockSize`; values saved by Byte Atlas 1.0.0 under the old `byteatlas.` names carry over.\n\n### Changelog\nExpand and correct the Prior art section; split the guard-test phrase literals so the source carries no literal token; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Byte Atlas",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/3317de3e-041d-4c7e-90ad-1fd8777330b6/versions/96ec3298-a59b-41b5-8a4d-85abc4beb5bf/platforms/4237/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/3317de3e-041d-4c7e-90ad-1fd8777330b6/versions/96ec3298-a59b-41b5-8a4d-85abc4beb5bf/platforms/4237/download/?notrack=1",
+    "path": "byte_atlas",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 01:10:16+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/byte-atlas",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Finds bounded call paths between functions",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797062552,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Finds call paths between functions: the shortest path, the K shortest paths or every simple path up to a length limit, with functions to avoid or to pass through in order. Every search is bounded, cancellable and deterministic, and runs in the background.\n\n## Features\n\n- Paths between any two functions, from or to the current function, from the entry points (optionally also exported functions, functions nobody calls or functions matching a pattern), and to the function called or referenced at the cursor. The same function as start and end lists the call cycles through it.\n- Three search modes: shortest path (breadth-first search), K shortest paths (Yen's algorithm) and all simple paths, each with a maximum number of calls per path; the enumerating modes also stop at a work budget and say so.\n- Sinks reachable from a function, sources reaching a function, and source-to-sink connections through a common caller, using curated presets of input APIs and dangerous sinks or your own regular expressions (patterns that could backtrack exponentially are rejected).\n- Groups of mutually recursive functions.\n- The call graph includes imports and merges thunks into their targets (both can be turned off) and can add address-taken references; calls it cannot resolve and functions Binary Ninja did not analyse are counted in every report, and the relevant ones are listed.\n- Results open as a Markdown report with links to every function and call site, optionally also as a flow graph, and can be exported as Graphviz DOT, JSON or Markdown.\n\n## Usage\n\nUse the commands in `Plugins > Call Paths`: Paths Between Functions..., Paths From This Function..., Paths To This Function..., Paths From Entry Points To This Function..., Paths To The Function Referenced Here..., Sinks Reachable From This Function..., Sources Reaching This Function..., Sources To Sinks..., Recursive Function Groups, Show Last Result as Graph, Export Last Result... and Rebuild Call Graph. The commands for the current function are also in its right-click Plugins menu. Searches can be cancelled from the status bar. Settings are under `Settings > Call Paths`.\n\n### Changelog\nReject more exponential-backtracking pattern shapes and keep pattern matching, name resolution and call-site scanning cancellable; render reports off the UI thread, skip flow graphs over 2000 functions and cap sink reports at 5000 paths; align the JSON reader's string caps with the writer; re-raise real import errors in the entry point. Replace textbook- and documentation-derived test vectors with graphs made up for the tests, add fuzzing of the file-header classifier, a Prior art section, a plugin.json longdescription, and menu paths and setting titles in the README.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Call Paths",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/25532e74-76d4-4c9c-baa1-98ccae8eb621/versions/bbf873e1-92e7-40b5-9284-59f2a8bf49fd/platforms/4243/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/25532e74-76d4-4c9c-baa1-98ccae8eb621/versions/bbf873e1-92e7-40b5-9284-59f2a8bf49fd/platforms/4243/download/?notrack=1",
+    "path": "call_paths",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-12 08:02:32+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/call-paths",
+    "subdir": "",
+    "type": [
       "helper"
     ],
     "version": "1.0.1",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Name COM GUIDs and type COM interface pointers",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214374,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Names the COM GUIDs in a binary and types the interface pointers that COM calls return.\n\n**What a run does** (Plugins > COM GUID Resolver > Resolve GUIDs and COM Calls, one undo step, cancellable):\n\n- Finds the 16-byte form of about 15,400 known GUIDs (IIDs, CLSIDs, LIBIDs, FOLDERID_, SID_, MF_ ... constants and PROPERTYKEYs, from win32metadata plus a curated supplement) and names and types them, e.g. `IID_IWbemLocator`, `CLSID_WbemLocator`, `PKEY_Title`.\n- Finds GUIDs written as text in strings (elevation monikers, CLSID registry paths).\n- Resolves calls of about 1,100 COM APIs (CoCreateInstance, CoGetObject, SHCreateItemFromParsingName, SHGetKnownFolderPath, SHCreateMemStream, D3D12CreateDevice, MULTI_QI arrays of CoCreateInstanceEx ...), IUnknown::QueryInterface and the methods of the interfaces they return, also on interface pointers held in globals and structure members (CoCreateInstance -> IWbemLocator::ConnectServer -> IWbemServices::ExecQuery -> IEnumWbemClassObject::Next), and types each out-pointer or returned interface pointer with the interface, using vtables of all 7,845 win32metadata interfaces.\n- Follows GUIDs built on the stack, copied from globals or produced by CLSIDFromString/CLSIDFromProgID, functions resolved with GetProcAddress, oleaut32 imports by ordinal, wrapper functions and exported DllGetClassObject.\n- Re-runs remove only annotations whose origin they examined again and no longer found.\n- Comments and tags every call and shows a report with clickable addresses.\n\n**Other commands:** Preview (no changes), Resolve COM Calls in Current Function, Identify GUID Here, Define GUID Here, Name GUID Here... (saves to your own database), Define Common Interface Types, Define Interface Type..., Search GUID Database..., Show GUID Database Summary, Remove COM GUID Resolver Annotations.\n\n**Prior art:** Binary Ninja's own COM support (GUID metadata in its Windows type libraries, the GUID renderer and Import Type by GUID) and Vector 35's COMpanion plugin, the COM Helper of IDA, Airbus CERT's ComIDA, Frank Boldewin's COM-Code-Helper scripts, the radare2 script r2com and Ghidra's GUID support cover similar ground; this is a modest, independent helper that uses no code from them (see the README). The GUID, interface and API data come from Microsoft's win32metadata (MIT).\n\n**Limitations:** values the program computes at run time, GUIDs passed through memory the MLIL does not show, and interfaces outside win32metadata (they are typed as IUnknown*) are not resolved. Existing user names and types are never replaced. No network access, no telemetry. See the README for settings and details.\n\n### Changelog\nExpand and correct the Prior art section; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "COM GUID Resolver",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/c73c6dc4-6c62-4d80-b505-f0bd4040c828/versions/a24cd3d7-6a13-469f-987e-ab89efebdd68/platforms/4249/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/c73c6dc4-6c62-4d80-b505-f0bd4040c828/versions/a24cd3d7-6a13-469f-987e-ab89efebdd68/platforms/4249/download/?notrack=1",
+    "path": "com_guid_resolver",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:12:54+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/com-guid-resolver",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Identifies and extracts entries from archive, firmware and installer containers",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214526,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Identifies and unpacks firmware, installer and archive containers inside Binary Ninja, in pure Python (no external tools, no network): reports the format, header and entries, extracts them, opens one in a new tab, annotates where stored entries begin, and finds containers embedded in firmware or self-extractors.\n\n## Features\n\n- 7-Zip: LZMA, LZMA2, Deflate, Deflate64, BZip2, BCJ2, the BCJ/PPC/IA64/ARM/ARMT/SPARC filters, Delta, SWAP2/SWAP4 and AES with a password (also encrypted headers).\n- Microsoft Cabinet (stored, MSZIP and LZX folders), OLE2 compound files (MSI, Office; property sets, OLE packages), SquashFS 2.x-4.0 (gzip, xz, lzma, LZO, LZ4, zstd; both byte orders), ISO 9660 with Rock Ridge, Joliet and El Torito, UDF 1.02-2.60, raw CD sector images, Electron ASAR, PyInstaller (CArchive and PYZ, encrypted PYZ), Android boot, vendor boot and sparse images, and UF2.\n- Every parser is bounded (extraction and input size limits, entry and nesting caps) and checks for cancellation; entry names are sanitised before anything is written, and a JSON manifest maps every entry to its file.\n- Quantum folders, PPMd, the ARM64 and RISC-V filters and MSI stream-name decoding are not offered, as only reference source code defines them; such entries are listed with the reason.\n\n## Usage\n\nUse the commands in `Plugins > Container Pack`: Identify Container (a report; nothing is written), Extract All Entries..., Extract One Entry..., Open Entry in New Tab..., Annotate Entry Offsets and Scan for Embedded Containers.... They run as background tasks with Cancel. Settings are under `Settings > Container Pack`: Extraction limit (MiB), default 256 (everything is held in memory); Input size limit (MiB), default 2048; Formats tried during detection; Restore executable bits, off by default.\n\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Container Formats Pack",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/2e90feed-4ab6-4248-9b20-adf103ff15b3/versions/16321a81-96d5-421b-8394-337bb5e8f7a9/platforms/4255/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/2e90feed-4ab6-4248-9b20-adf103ff15b3/versions/16321a81-96d5-421b-8394-337bb5e8f7a9/platforms/4255/download/?notrack=1",
+    "path": "container_formats_pack",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:15:26+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/container-pack",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Code coverage overlay with set algebra",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214197,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Loads code coverage into Binary Ninja, highlights the covered basic blocks (and, in partly executed blocks, the instructions that ran), combines coverage sets with set expressions such as `B - A`, and lists the coverage frontier: covered blocks with a successor that was never reached.\n\n## Features\n\n- Reads drcov logs (header versions 2 and 3, module table versions 1 to 5, binary and text block tables, as written by DynamoRIO's drcov, Lighthouse's Frida script and QEMU's drcov plugin), module+offset files and address lists; the format is detected from the contents.\n- Maps the coverage onto the open binary by PE timestamp and checksum, file name or size, rebased onto the view; for an address list recorded under ASLR it looks for the page-aligned shift that fits, or asks for the base address.\n- Highlights a set in one color or as a heat map of hit counts, and restores the previous colors when the highlight is cleared.\n- Combines sets with `|`, `&`, `-`, `^`, `~`, `ALL` and `TOUCHED(...)`.\n- Reports block, instruction and byte coverage per function and the coverage frontier, ordered by how much uncovered code lies behind each branch; comments the frontier branches and creates functions where executed code lies outside the analysis.\n- Exports reports and frontiers as CSV, JSON or Markdown, and sets as drcov, module+offset or address-list files.\n- Stores the sets in the database; they are mapped again after reanalysis or a rebase.\n\n## Usage\n\nUse the commands in `Plugins > Coverage Explorer`: Load Coverage File..., Load Coverage Directory..., Combine Coverage Sets..., Rename Coverage Set..., Highlight Coverage Set..., Clear Highlight, Show Coverage Report..., Show Coverage Frontier..., Comment Coverage Frontier..., Remove Frontier Comments, Create Functions at Unanalysed Coverage..., Export Coverage Report..., Export Coverage Frontier..., Export Coverage Set..., Remove Coverage Set... and List Coverage Sets; Show Coverage at Address and Show Function Coverage are in the right-click menu. The work runs in the background with Cancel, and highlights, frontier comments and created functions are one undo step each. Settings are under `Settings > Coverage Explorer`.\n\nThe drcov format comes from DynamoRIO, and the module+offset format and the idea of combining coverage sets from Lighthouse by Markus Gaasedelen; Lighthouse and bncov by ForAllSecure are long-standing coverage plugins for Binary Ninja. With thanks to these projects: Coverage Explorer is a small, independent helper that contains none of their code and is not affiliated with or endorsed by them. The README lists the credits in full.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.3.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Coverage Explorer",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/cb73e7fc-0110-441c-8590-b169224400cc/versions/2920aef1-8d0a-4da5-9047-1c3be9704b7f/platforms/4261/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/cb73e7fc-0110-441c-8590-b169224400cc/versions/2920aef1-8d0a-4da5-9047-1c3be9704b7f/platforms/4261/download/?notrack=1",
+    "path": "coverage_explorer",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:09:57+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/coverage-explorer",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.3",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "User-defined taint propagation over SSA",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797207584,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Dataflow Labels gives data user-defined labels (for example network or environment) where sources produce it, propagates them forward over MLIL SSA, through the memory that calls, stores and loads touch and through calls between analyzed functions, and reports every place where labeled data reaches a sink (for example the command of system), with a trace from the source to the sink.\n\n## Features\n\n- Built-in rules for common C runtime, POSIX, OpenSSL and Win32 sources, propagators and sinks. Rules are JSON files (sources, propagators, sanitizers and sinks) that can be exported, edited and loaded per view or through the Rules File setting.\n- Labels follow MLIL SSA definitions, the memory behind pointers (address-taken locals, globals, buffers filled by calls, pointers kept in structures) and calls between analyzed functions, which are summarized per calling context.\n- Sink rules check call arguments, the targets of unresolved indirect calls and jumps, and the addresses of stores and loads; every alert has a trace from the source to the sink.\n- Results appear as a Markdown report, as comments and tags at alert sites and as instruction highlights in the label's color, and are stored in the analysis database. Alerts can be exported as JSON or Markdown.\n- Manual sources and sinks can be added from the right-click menu.\n\n## Usage\n\nRun `Plugins > Dataflow Labels > Run Propagation`: the analysis runs as a background task with Cancel, and the report opens when it ends. `Run Propagation from This Function` limits a run to one function and its callees. In the right-click menu, `Show Labels Here` lists what is labeled at an address, and `Add Source Here...` and `Mark Sink Here...` add manual sources and sinks. `Show Report`, `Clear Results`, `Export Alerts as JSON...`, `Export Report as Markdown...` and the `Rules` submenu are in the same menu. The changes a run makes to the view are one undo step. Settings are under `Settings > Dataflow Labels`.\n\nThe analysis is static and heuristic: its results are leads for manual review, not proof.\n\n### Changelog\nSplit the guard-test phrase literals so the source carries no literal token; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Dataflow Labels",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/241ffa78-e149-44bd-98bf-70e9ed5a8fcc/versions/51e8be07-960e-487a-b6cb-e08c50147814/platforms/4267/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/241ffa78-e149-44bd-98bf-70e9ed5a8fcc/versions/51e8be07-960e-487a-b6cb-e08c50147814/platforms/4267/download/?notrack=1",
+    "path": "dataflow_labels",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:19:44+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/dataflow-labels",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Hex, YARA, regex, text, integer and IL/Pseudo C search with clickable reports",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797060831,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Searches a binary for byte patterns, YARA hex strings, regular expressions, text in many encodings and integer values, and searches the disassembly, IL and Pseudo C listings for text. Every search runs as a cancellable background task and ends in a report whose addresses you can click.\n\n## Features\n\n- Hex Pattern: 4D 5A ?? 00, nibble (4?) and bit (b0100????) wildcards, \\x4D\\x5A, 0x4D, 0x5A and code-style masks (xx??).\n- YARA Hex String: jumps [2-4] and [-], alternations ( 4D | 5A 90 ), ~ negation and comments, matched in linear time.\n- Regular Expression: Python bytes regexes with capture groups.\n- Text String: ASCII, UTF-8/16/32, Latin-1, cp932, EBCDIC and any other stateless Python codec, full Unicode ignore-case, NUL-terminated, every single-byte XOR key or the base64 forms.\n- Integer Value: 8/16/32/64-bit values in little or big endian, such as pointers to an address.\n- IL Text: substring, whole-word or regex search of disassembly, LLIL, MLIL, HLIL, Pseudo C and SSA listings, in all functions, the current function or the selection.\n- Results can be tagged and highlighted (one undo step), saved as CSV or JSON, visited with Find Next / Find Previous, and repeated from a per-database history.\n\n## Usage\n\nUse the commands in `Plugins > Deep Search` (Hex Pattern..., YARA Hex String..., Regular Expression..., Text String..., Integer Value..., IL Text..., Search Within Selection..., Find Selected Bytes..., IL Text in Selection..., Find Next Match, Find Previous Match, Repeat Last Search, Search History..., Save Last Results... and Clear Tags and Highlights...). Byte searches cover all, executable or non-executable segments, the whole view, the selection or the raw file (unmapped bytes included). Settings are under `Settings > Deep Search`.\n\nThe YARA hex-string syntax and the xor/base64 text forms follow the public YARA documentation, with thanks to its authors; Deep Search is an independent helper, not affiliated with or endorsed by VirusTotal or Vector35.\n\n### Changelog\nWindowed scans that also cover long matches, memory and size caps for unbounded jumps and text-string variants (checked before any form is built), a single versioned per-view state document that reads the earlier history and highlight lists and leaves state from a newer version untouched, settings renamed to deep_search.* with the old deepSearch.* names as aliases, cancellable background clearing and saving, no tags or highlights from a cancelled search, a standard Extension Manager install instruction, and a README with Installation, Limitations, Prior art and third-party notices.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Deep Search",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/3ba31465-78d4-4132-8713-9cd667c7a577/versions/03d6d5e5-9bce-4246-adc2-f5fe825521c7/platforms/4273/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/3ba31465-78d4-4132-8713-9cd667c7a577/versions/03d6d5e5-9bce-4246-adc2-f5fe825521c7/platforms/4273/download/?notrack=1",
+    "path": "deep_search",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-12 07:33:51+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/deep-search",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.1",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Recovers WDM/KMDF dispatch routines and IOCTL codes and flags IOCTL risks",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797057480,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "A first pass over Windows kernel drivers (WDM and KMDF): recovers the dispatch routines, KMDF callbacks and IOCTL codes with the code that handles each of them, checks how the device is exposed and lists IOCTL attack-surface patterns that deserve a closer manual look. Everything it reports is a heuristic starting point for review, not a vulnerability verdict.\n\n## Features\n\n- WDM: recovers `MajorFunction[]`, `DriverUnload`, `DriverStartIo`, `AddDevice` and fast I/O `FastIoDeviceControl` from the stores in `DriverEntry` and the functions it calls (x64, x86 and ARM64 layouts).\n- KMDF: locates the `WDF_BIND_INFO` structure, names the `WdfFunctions_01xxx` table pointer, resolves `WdfFunctions[i](...)` calls and recovers callbacks such as `EvtIoDeviceControl`, `EvtIoInCallerContext` and `EvtIoDefault` from the KMDF calls that register them.\n- IOCTL/FSCTL codes: follows `IoControlCode` through copies, subtraction chains, shifts and masks to the codes each handler compares it with, the branch and callee that handle each code and the buffer-length checks; falls back to IOCTL-shaped constants (with a strict filter) when no data flow is found.\n- Decodes control codes like the `CTL_CODE` macro and names about 850 documented Microsoft codes; names in ranges vendors also use are shown only as possible names.\n- Device exposure: device names, symbolic links, the user-mode path and SDDL strings from `IoCreateDevice`, `IoCreateDeviceSecure`, `IoCreateSymbolicLink` and the KMDF equivalents.\n- Risk findings with a level and score: `METHOD_NEITHER` and `FILE_ANY_ACCESS` codes, user buffers read without probing, missing length or MDL checks, dangerous kernel routines and privileged instructions, and permissive device security.\n- Annotations (each can be switched off): renames default-named handlers, applies WDK prototypes, adds comments, highlights and tags, and shows recovered codes with a `DRIVER_TRIAGE_IOCTL` enum. The annotations of one run are one undo step, and Remove Annotations takes the comments, highlights, tags and enum displays away again and restores the names of renamed functions.\n\n## Usage\n\nOpen a driver and run **Plugins > Driver Triage > Analyze Driver**. The analysis waits for Binary Ninja's own analysis, runs in the background (Cancel is in the status bar), stores the report in the database and opens it. **Show Last Report** and **Export Report...** (Markdown, JSON or text) work on the stored report, and **Remove Annotations...** takes back what the plugin added. **Decode IOCTL Code...** decodes a typed value such as `0x222003` or `CTL_CODE(...)`; **Decode IOCTL Constants Here** and **Comment IOCTL Constants Here** (right-click an instruction) decode the constants of one instruction. The settings are in the *Driver Triage* group (`driver_triage.*`), and `python -m driver_triage` runs the same analysis headless where the Binary Ninja licence allows it.\n\n### Changelog\nWindowed, cancellable binary searches and table scans; caps on rebuilt IOCTL codes and linear-time PE/graph checks; a versioned annotation log that tolerates missing, corrupt or newer data; long-running commands moved to background tasks. Settings move to the driver_triage group, with the 1.0.0 driverTriage keys kept read-only and migrated. IOCTL/FSCTL and KMDF name tables are regenerated from Microsoft's MIT-licensed windows-sys crate and Windows-Driver-Frameworks headers, with PROVENANCE.md, and IL fixtures are synthetic. The README gains Prior art and Data sources sections. New tests cover API conformance, PE parsing, tables and provenance.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Driver Triage",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/b79fa4ac-2bc1-49fd-8b73-125c1bfaf319/versions/a6509914-1ec6-4d40-9f88-11ae1f9aebd7/platforms/4279/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/b79fa4ac-2bc1-49fd-8b73-125c1bfaf319/versions/a6509914-1ec6-4d40-9f88-11ae1f9aebd7/platforms/4279/download/?notrack=1",
+    "path": "driver_triage",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-12 06:38:00+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/driver-triage",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.1",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Find main, WinMain, DllMain and DriverEntry",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797208388,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Main Finder follows the C runtime's start-up code from a binary's entry point (`_start`, `mainCRTStartup`, `_DllMainCRTStartup`, `GsDriverEntry`, ...) to the program's own entry point, and can name, type, comment and tag what it finds.\n\n## Features\n\n- Finds `main`, `wmain`, `WinMain`, `wWinMain`, `DllMain`, `DriverEntry`, Go's `main.main`, a Rust, D or Nim main, a Delphi program block and a UEFI image's entry point.\n- Recognizes the start-up code of glibc, musl, uClibc, Android bionic, the BSDs, newlib, Mach-O crt1, Visual C++ (dynamic and static CRT, DLLs), MinGW-w64, Cygwin/MSYS2, the WDK, KMDF and UMDF, EDK2 and gnu-efi, most of them also in stripped binaries; Delphi and C++Builder start-up code by name.\n- Reads Go's `main.main` from the Go runtime's function table (pclntab), also in stripped binaries.\n- Reports the evidence and a confidence for every result, the alternatives, the results below the confidence threshold and every change made, with clickable addresses.\n\n## Usage\n\nThe commands are under `Plugins > Main Finder`:\n\n- Find main/WinMain/DllMain and Annotate: rename, type, comment and tag what was found (one undo step, including any function created to follow the start-up code)\n- Find main/WinMain/DllMain (Report Only): the same search without changing anything\n- Find and Annotate From Current Function / Find From Current Function (Report Only): start at the current function\n- Annotate Current Function As...: apply a chosen kind's name, prototype, comment and tag to the current function\n- Show Last Results / Export Last Results as JSON...\n\nSearches run as cancellable background tasks. The settings (the minimum confidence and which annotations to apply) are under `Settings > Main Finder`.\n\n### Changelog\nExpand and correct the Prior art section; split the guard-test phrase literals so the source carries no literal token; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Main Finder",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/a2e27360-6f9c-49dc-95b2-575fc626052a/versions/fa71eaa0-34e2-4411-8079-3bb38d2e7c8a/platforms/4285/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/a2e27360-6f9c-49dc-95b2-575fc626052a/versions/fa71eaa0-34e2-4411-8079-3bb38d2e7c8a/platforms/4285/download/?notrack=1",
+    "path": "main_finder",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:33:08+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/entry-finder",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Recover SEH, MSVC C++ EH and DWARF/LSDA exception handlers (x86, x64, ARM)",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214411,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Exception Flow reads the exception-handling metadata compilers leave in a binary and shows which code is protected and where control goes when an exception is raised: Windows x64/ARM64 unwind data, x86 SEH scope tables, MSVC C++ FuncInfo/FuncInfo4 (FH3/FH4), MinGW GCC tables, DWARF .eh_frame LSDAs, Mach-O compact unwind and ARM EHABI. Handler routines are identified by name, by what they call or by the tables they read, so stripped binaries work too.\n\nRun Plugins > Exception Flow > Recover Exception Handlers (or the Report Only variant to change nothing). It annotates the view in one undo step - comments, EH tags, named funclet functions and code references to the handlers - and opens a report with clickable addresses grouped by function. Right-click a function for Show Handlers for This Function and Show Exception Metadata for This Function; Parse Here decodes a single structure at the cursor. Export Regions saves the result as JSON or CSV and Remove Annotations undoes it.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; make the timing regression test measure CPU time and scaling instead of wall clock; bump to 1.1.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Exception Flow",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/f65c147c-781e-476d-9763-7a58a94c84f5/versions/36de8d20-d311-45a3-bf90-39acbfee90a4/platforms/4291/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/f65c147c-781e-476d-9763-7a58a94c84f5/versions/36de8d20-d311-45a3-bf90-39acbfee90a4/platforms/4291/download/?notrack=1",
+    "path": "exception_flow",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:13:31+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/exception-flow",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.1.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Apply IDA FLIRT signatures in Binary Ninja",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797209778,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Applies IDA FLIRT signature files (`.sig` versions 5 to 10, compressed or not, and `.pat` pattern files) to the functions of a Binary Ninja view and names the functions that match as library functions. The format of a file is detected from its contents.\n\n## Features\n\n- Checks the 32-byte leading pattern, the CRC-16 block and the tail bytes of every module, and compares referenced names with the symbols the code refers to; functions whose callees the same run names are matched again.\n- Names that stay ambiguous are reported as collisions (with a comment and a `FLIRT collision` tag) instead of being guessed; matches below the confidence threshold and existing names that were kept are listed in the report.\n- Applies the other public names of a matched module, optionally creating functions there; demangles MSVC and Itanium names and can apply the prototypes they encode.\n- Runs one signature file, every signature file of a folder, or one file against the current function only, and can preview a run without changing anything.\n- Shows a Markdown report, tags renamed functions, and reverts the names, comments, tags and functions it applied.\n\n## Usage\n\nUse the commands in `Plugins > FLIRT Loader`: Apply signature file..., Apply all signature files in a folder..., Apply signature file to current function..., Preview signature file matches..., Show signature file information... and Remove applied names and comments. After their prompts the commands run as background tasks with Cancel, and all changes of one run are one undo step. Settings are under `Settings > FLIRT Loader`.\n\nFLIRT is a technology of Hex-Rays. This small, independent helper follows the public documentation of the formats (the README credits the projects it relies on) and is not affiliated with or endorsed by Hex-Rays. Signature files of format version 11 (IDA 9.5 and later) are not supported.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; split the guard-test phrase literals so the source carries no literal token; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "FLIRT Loader",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/9f2d8d87-185c-4c6c-bc3c-b8d8bea07e33/versions/56b9953c-844b-40d5-a4f1-fe4800cab50c/platforms/4297/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/9f2d8d87-185c-4c6c-bc3c-b8d8bea07e33/versions/56b9953c-844b-40d5-a4f1-fe4800cab50c/platforms/4297/download/?notrack=1",
+    "path": "flirt_loader",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:56:18+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/flirt-loader",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Recover Go function names, types and build info",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797210680,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Recovers function names, source positions (including inlined calls), struct types, runtime data and build information from the runtime metadata of Go executables (ELF, PE and Mach-O): the pclntab of Go 1.2 and later, and the moduledata and type descriptors of Go 1.7 to 1.27.\n\n## Features\n\n- Finds and decodes the pclntab of every layout (also in obfuscated binaries whose magic was changed, and picks the right one when a program embeds another Go program).\n- Creates and names the Go functions (only analysis names like `sub_...` are replaced), comments their source file and line, marks runtime functions that never return, and annotates every source line change, naming inlined functions.\n- Decodes the type descriptors (also those no typelink reaches) and itabs, defines the named structs as C types with per-interface itab structs, and names and types the runtime data (moduledata, pclntab header, descriptors, itabs).\n- Shows the build info (Go version, modules, dependencies, settings) and exports everything as JSON or the dependencies as go.mod text.\n\n## Usage\n\nUse the commands in `Plugins > Go Metadata Recovery`: Recover All, Recover Functions, Recover Types, Show Build Info, Show Report (No Changes), Export Metadata..., Annotate Source Lines (one function; also in the function context menu), Annotate Source Lines (All Functions) and Remove [go-recover] Comments. Every command runs in the background with Cancel; the changes of a command are one undo step. Settings are under `Settings > Go Metadata Recovery`.\n\nThe decoding follows the public Go runtime, `debug/gosym` and `debug/buildinfo` sources (The Go Authors, BSD-3-Clause). With sincere thanks to the authors of the related work credited in the README, among them GoReSym by Mandiant, redress by Joakim Kennedy and the Binary Ninja extensions GoLang binary parser (Jacopo Ferrigno), Add GoReSym Info (Xusheng), GO Loader Assist (Michael Rodler), Golang Symbol Restore (Daniel Weber) and Golang Symbol Restore 1.18+ (Spencer Merrill); no code from them is used, and this plugin is not affiliated with or endorsed by them.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; expand and correct the Prior art section; bump to 1.2.1.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Go Metadata Recovery",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/238c2da1-f279-4b3c-b283-ca45085bfc2c/versions/f03d0ed4-53b6-42d5-b6b1-a501b8be352a/platforms/4303/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/238c2da1-f279-4b3c-b283-ca45085bfc2c/versions/f03d0ed4-53b6-42d5-b6b1-a501b8be352a/platforms/4303/download/?notrack=1",
+    "path": "go_metadata_recovery",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 01:11:20+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/go-recover",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.2.1",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Offline API-hash resolver with inline constant rendering",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214629,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Resolves API-hash constants offline. Shellcode and malware often find Windows APIs by hashing export names; HashForge recognises such 32-bit hashes, names them in comments and shows the resolved name next to the constant in decompiled code, for example `0x726774c /* kernel32!LoadLibraryA */`.\n\n## Features\n\n- 22 built-in hash algorithms (ROR-13, the Metasploit block_api hash, CRC-32, djb2, FNV-1, FNV-1a, sdbm and Jenkins one-at-a-time, most also on the ASCII upper-cased and the UTF-16LE name), custom algorithms written in a small language, and an optional XOR key.\n- Resolves the constants of the disassembly and of Medium Level IL in one function or in all functions, writes `[HashForge]` comments and renders the resolved names in High Level IL and its language views.\n- Scans readable segments for tables of known hashes stored as 32-bit words or as 64-bit words with a zero upper half.\n- Identifies the algorithm, XOR or additive key, or rotation count behind known name=hash samples.\n- Builds its corpus offline from DLLs on your own system: the exports of the open binary or of every DLL in a folder, read with its own PE export-table parser. HashForge ships no export names. The hash lookup can be exported to a .json.gz hash database and loaded again.\n- No network access. What was resolved is stored in the database, and the annotations of a command form one undo step.\n\n## Usage\n\nFirst add export names with `Plugins > HashForge > Corpus > Import exports from DLL folder...` or `Plugins > HashForge > Corpus > Add exports of this binary`. Then use the commands in `Plugins > HashForge`: Resolve API hashes in all functions, Resolve API hashes in current function, Scan data for hash tables, Identify hash algorithm..., Corpus > Export hash database... and Clear HashForge annotations. Commands run as background tasks with Cancel. Settings are under `Settings > HashForge`.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.3.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "HashForge",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/108fb281-862f-4654-8a7c-3eac82c47946/versions/2375f557-214b-4890-a1fd-234ee851d47a/platforms/4309/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/108fb281-862f-4654-8a7c-3eac82c47946/versions/2375f557-214b-4890-a1fd-234ee851d47a/platforms/4309/download/?notrack=1",
+    "path": "hashforge",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:17:09+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/hashforge",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.3",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "glibc heap analyzer: chunks, arenas, tcache, free lists and corruption checks",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214790,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Heap Lens decodes the glibc ptmalloc heap (glibc 2.17 to 2.44) from memory a Binary Ninja view can read, such as a core dump, a debugger view or a raw memory dump, and reports where its structures disagree.\n\n## Features\n\n- Walks every chunk of the main heap and of thread heaps (found through `heap_info`), with the arena's fastbins, unsorted, small and large bins and the tcache.\n- Checks them in the spirit of glibc's own integrity checks: double frees, broken `fd`/`bk` and `fd_nextsize`/`bk_nextsize` links, overwritten chunk and top sizes, `NON_MAIN_ARENA` and `IS_MMAPPED` misuse, tcache count and key problems.\n- Takes the glibc version and structure layout from the settings or the libc banner, and corrects them from the data when they do not fit.\n- Shows a Markdown report with clickable addresses and can export it as JSON; optionally adds comments, issue tags and the glibc structure types to the view.\n\n## Usage\n\nOpen a core dump or memory dump, select the start of the `[heap]` mapping (or of a thread heap) and run **Plugins > Heap Lens > Analyze Heap Starting Here**, or run **Analyze Main Heap** or **Analyze All Arenas** to find the heaps from `main_arena`. **Show Chunk Header Here** decodes a single chunk. A static executable on disk has no heap to analyse.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Heap Lens",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/72f3d821-4866-4076-acbb-8bad45307cf1/versions/3bf11189-a648-49fd-9dde-16631577b92a/platforms/4315/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/72f3d821-4866-4076-acbb-8bad45307cf1/versions/3bf11189-a648-49fd-9dde-16631577b92a/platforms/4315/download/?notrack=1",
+    "path": "heap_lens",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:19:50+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/heap-lens",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Extract and validate IOCs from binary strings",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797169040,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Extracts indicators of compromise (IOCs) from the strings of a binary, validates them, and shows them in a report or exports them as JSON, CSV or a STIX 2.1 bundle. Everything runs locally; the plugin makes no network connections.\n\n## Features\n\n- Finds http/https URLs, domains, IPv4 and IPv6 addresses, e-mail addresses, MD5/SHA-1/SHA-256 hashes, Bitcoin addresses (Base58Check and Bech32/Bech32m checksums are verified), Windows registry keys and Windows and Unix file paths.\n- Scans every string Binary Ninja found (ASCII, UTF-8, UTF-16, UTF-32), or the raw bytes of a selection as ASCII and UTF-16LE, and gives the exact address of each IOC.\n- Gives each IOC a fixed heuristic confidence; a minimum-confidence setting hides likely false positives such as code identifiers and file names.\n- Defangs URLs, domains, IP addresses and e-mail addresses in the on-screen report; exports are never defanged.\n- Shows the 4 bytes at an address, or an integer you enter, as an IPv4 address in both byte orders and as a port.\n\n## Usage\n\nUse the commands in `Plugins > IOC Harvester`: Harvest IOCs from strings, Harvest IOCs from selection, Export IOCs (JSON, CSV or STIX 2.1 bundle), Decode IPv4 and port at address, and Decode integer as IPv4 and port. Scans run in the background and can be cancelled. Settings are under `Settings > IOC Harvester`.\n\n### Changelog\nDocumentation only. The Prior art section now credits IoC Ninja (CX330) and notes IOC Harvester's own additions (STIX 2.1 export, numeric IPv4 and port decoding, raw-byte scanning, Bitcoin address validation). No functional or behavioural changes.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "IOC Harvester",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/db6adff6-38d3-4aa2-a3f8-858b867ba911/versions/e1617166-be28-4881-9eb6-339836962833/platforms/4327/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/db6adff6-38d3-4aa2-a3f8-858b867ba911/versions/e1617166-be28-4881-9eb6-339836962833/platforms/4327/download/?notrack=1",
+    "path": "ioc_harvester",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-13 13:37:20+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/ioc-harvester",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Track, group, toggle and export byte patches",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797208044,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Keeps a list (the ledger) of the byte patches made to a binary in the analysis database: for each patch the virtual address, file offset, original and patched bytes, an optional group and note, and whether it is applied. Patches can be toggled, grouped, reverted and exchanged with other tools as IPS, IPS32, IDA DIF, x64dbg 1337 or JSON files.\n\n## Features\n\n- Patch Bytes Here... writes hex bytes (`90 90`, `EB05`, `0x90,0x90`) at an address and records them; a patch that crosses a segment boundary is stored as one entry per mapping.\n- Scan for Untracked Patches and Scan Against File... compare the view's file data with the unmodified file on disk and record every difference the ledger does not already explain.\n- Toggle one patch, a group or all patches (a disabled patch shows its original bytes), revert a patch or all patches, or forget a patch without changing any bytes. Each command is one undo step; after an undo or a rebase the ledger updates its enabled flags and addresses the next time one of its commands runs.\n- Overlapping patches are layered in the order they were added, so toggling or reverting one layer leaves the others intact.\n- Show Ledger opens a report with each patch's state, address, file offset, size, bytes, group and note; patches whose bytes were changed afterwards are marked and overlapping patches are listed.\n- Import and export IPS and IPS32 (file offsets, optional RLE records), IDA DIF (file offsets), x64dbg 1337 (addresses relative to the image base) and Patch Ledger JSON (the whole ledger, including disabled patches, groups and notes). Imports skip patches already in the ledger and, optionally, patches whose recorded original bytes do not match the view.\n\n## Usage\n\nUse the commands in `Plugins > Patch Ledger`: Show Ledger, Scan for Untracked Patches, Scan Against File..., Toggle Group..., Enable All Patches, Disable All Patches, Revert All Patches..., Export > IPS..., IPS32..., IDA DIF..., x64dbg 1337... and JSON..., and Import > with the same formats. The address commands (Patch Bytes Here..., Toggle Patch Here, Revert Patch Here, Forget Patch Here, Set Group for Patch Here..., Set Note for Patch Here...) are also in the right-click menu. Show Ledger, the scans, the imports and exports, Toggle Group, Enable All, Disable All and Revert All run as background tasks with Cancel; a cancelled import changes nothing. Settings are under `Settings > Patch Ledger`.\n\nThe IDA DIF and x64dbg 1337 formats come from IDA Pro (Hex-Rays) and x64dbg, and IPS and IPS32 are long-standing community formats used by tools such as Lunar IPS (FuSoYa), Floating IPS (Alcaro) and Atmosph\u00e8re; these projects and their authors are credited with thanks in the README's Prior art section. Patch Ledger is a modest, independent helper that follows the public descriptions of those formats. No code from these projects is used, and Patch Ledger is not affiliated with or endorsed by them.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; make the timing regression test measure CPU time and scaling instead of wall clock; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Patch Ledger",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/68439f27-bc84-4cae-9796-1f88ab6f71dc/versions/8390be7e-7cf4-49cc-8262-c8fa7b09661d/platforms/4369/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/68439f27-bc84-4cae-9796-1f88ab6f71dc/versions/8390be7e-7cf4-49cc-8262-c8fa7b09661d/platforms/4369/download/?notrack=1",
+    "path": "patch_ledger",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:27:24+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/patch-ledger",
+    "subdir": "",
+    "type": [
+      "helper",
+      "ui"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "PE anomaly scoring and toolchain detection",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214387,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "PE Anomaly Triage gives a first look at Windows PE files in Binary Ninja: an anomaly score, the toolchain where the file names it, and the structures that matter for triage, in one report. It works alongside Binary Ninja's built-in Triage Summary view (hashes, entropy, PE headers, the Rich header's tool names, imports, exports, resources, strings) and adds the checks, annotations and folder triage below.\n\n## Features\n\n- More than 100 structural and statistical anomaly checks (sections, headers, data directories, imports and exports, the entry point, TLS, checksum and timestamps, the Rich header, .NET, resources, the overlay, the certificate table, mitigations), combined into a 0-100 score that ranks files for review.\n- Compiler, run-time, installer and bundler identification from documented run-time imports, the CLR header, the linker version, a few section names and identifying strings that the tools themselves write (for example Go, Rust, Nim, GHC, Zig, MinGW, Delphi, Microsoft Visual C++, .NET, NSIS, Inno Setup, 7-Zip SFX, PyInstaller and Electron), with every piece of evidence listed.\n- Optional user signatures in a PEiD-style userdb.txt or JSON file, also compared at the code the entry point jumps to. No packer or protector byte signatures are built in.\n- The decoded Rich header with its checksum check, the imphash (computed as pefile does), the PE checksum, TLS callbacks, section, resource and overlay entropy, the overlay type, version information, the manifest's execution level, exports and the certificate table.\n- Comments and tags at the entry point, its jump target, the TLS callbacks and high-entropy sections and resources; TLS callbacks get a function and the name tls_callback_N where they have none yet (names from Binary Ninja's PE loader are kept). One run is one undo step.\n- The report is stored in the database and can be exported as JSON or Markdown.\n- Folder triage of every PE file in a folder without opening them, sorted by anomaly score and exportable as CSV, JSON or Markdown.\n\n## Usage\n\nOpen a PE file and run Plugins > PE Triage > Triage file. The report opens in a report tab and is stored in the database; Show stored report, Export report as JSON..., Export report as Markdown... and Clear annotations... work on the stored report. Plugins > PE Triage > Triage folder... triages a whole folder, and Export folder triage... saves its table. The settings (comments, tags, TLS functions, entropy threshold, maximum file size, user signature file, triage on open) are under Settings > PE Triage.\n\nEverything runs locally in pure Python; nothing is sent anywhere.\n\n### Changelog\nExpand and correct the Prior art section; bump to 1.1.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "PE Anomaly Triage",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/19be43c9-0538-4e57-a7de-2886bd11a622/versions/c09aba2e-ca7e-41bc-845b-0b1956c139a9/platforms/4381/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/19be43c9-0538-4e57-a7de-2886bd11a622/versions/c09aba2e-ca7e-41bc-845b-0b1956c139a9/platforms/4381/download/?notrack=1",
+    "path": "pe_anomaly_triage",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:13:07+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/pe-triage",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.1.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Cycle constant displays, edit constants, step through variable uses",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214810,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Commands for the constant or variable under the cursor, made to be bound to keys.\n\n## Features\n\n* **Cycle Constant Display Forward / Backward**: step the constant under the cursor through hex, signed hex, signed and unsigned decimal, bitwise complement, character, byte-swapped character, binary, octal, float, double and FALSE/TRUE. Displays that would not change the text are skipped, so every press is visible. Works in disassembly and IL views.\n* **Display Constant as BOOL**: show 0 or 1 as FALSE or TRUE (defines the type QA_BOOL once).\n* **Reset Constant Display**: back to Binary Ninja's default display.\n* **Choose Constant...**: pick which constant of an instruction the display commands change.\n* **Edit Constant...**: type a new value (numbers, 'RIFF'-style character constants, expressions such as 0x1000+0x20, or symbols) and patch the instruction: in place when the encoding allows it (also bit fields and PC-relative targets), otherwise re-assembled and NOP-padded, after showing the new bytes unless that question is turned off. One undo step.\n* **Next / Previous Variable Use**: step through the uses of the variable (or global) under the cursor in the order the IL text reads.\n* **Choose Variable to Follow...**: pick which variable the navigation commands follow.\n\n## Usage\n\n**No keys are bound by default: bind the commands in Edit > Keybindings (Binary Ninja > Preferences > Keybindings on macOS; search for \"Quick Actions\").** They are also in Plugins > Quick Actions, the right-click menu and the command palette. Results and failures appear in the log and the status bar.\n\nThe settings, in the Quick Actions group of Binary Ninja's settings, turn re-assembly and its confirmation on or off, choose whether variable navigation wraps around and which IL it follows, and set the displays of the cycle.\n\n### Changelog\nExpand and correct the Prior art section; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Quick Actions",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/899987e4-b886-41f9-a9f2-4495a44abd2a/versions/39809179-ccdb-4514-9906-0d97e209e325/platforms/4393/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/899987e4-b886-41f9-a9f2-4495a44abd2a/versions/39809179-ccdb-4514-9906-0d97e209e325/platforms/4393/download/?notrack=1",
+    "path": "quick_actions",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:20:10+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/quick-actions",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Export names and types as ELF/DWARF symbols",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797060839,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Writes the function and data names, types, prototypes and section layout recovered in Binary Ninja into files that debuggers and other tools load: an ELF symbol file with DWARF 4 debug information, an MSVC-style linker map, and GDB and LLDB scripts that load the symbols at a module's runtime address.\n\n## Features\n\n- ELF symbol file (32- or 64-bit, matching the architecture) with function, alias, import stub (`name@plt`) and slot (`__imp_name`), data and optional local label symbols, one placeholder section for each section of the binary, and the binary's ELF build-id, PE CodeView GUID or Mach-O UUID as `.note.gnu.build-id`, so GDB and LLDB can match the file to the module.\n- DWARF 4: functions with prototypes and split address ranges, typed data, namespaces and class members, and structures, unions, classes, enumerations, arrays, typedefs, pointers and base types.\n- MSVC-style linker map (`link.exe /MAP` layout) numbered by the binary's own sections.\n- GDB and LLDB scripts whose load address is one editable value (`$sym_base` or `--slide`), followed by verification lookups; the scripts never contain symbol names.\n- ARM and Thumb: the Thumb bit in function symbols and `$a`/`$t`/`$d` mapping symbols (`$x`/`$d` for AArch64).\n\n## Usage\n\nUse the commands in `Plugins > Symbol Exporter`: Export ELF Symbol File..., Export Linker Map... and Export GDB/LLDB Bundle... (asks for a folder and the module's runtime base address). Commands run in the background with Cancel and, while analysis is still running, ask whether to wait for it. Files are written through temporary files, and the bundle replaces all four of its files or none. Settings are under `Settings > Symbol Exporter`; values saved under the earlier `symbolExporter.*` keys are carried over.\n\nBinary Ninja's own DWARF Export and the other tools that inspired this helper are credited in the README; no code from them is used.\n\n### Changelog\nBounded DWARF range-list and ELF note scanning, memoised type conversion with step and depth caps, limits on scopes, parameters and function chunks, control-character escaping in exported names and report text, randomly named exclusive temporary files, Windows device-name file stems, address-space-end clipping in ELF sections and DWARF ranges, settings renamed to symbol_exporter.* with aliases for the earlier keys, a stricter entry point, a Prior art section, and test vectors rewritten without content reproduced from the DWARF standard.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Symbol Exporter",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/763e90dc-a477-4e9e-9afc-fc4e44762709/versions/be3537a2-25c2-481d-82fc-a2c98035fb24/platforms/4423/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/763e90dc-a477-4e9e-9afc-fc4e44762709/versions/be3537a2-25c2-481d-82fc-a2c98035fb24/platforms/4423/download/?notrack=1",
+    "path": "symbol_exporter",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-12 07:33:59+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/symbol-exporter",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.1",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "User-defined MLIL simplification rules",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797207839,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Write simplification rules such as `(?x ^ ?y) + 2*(?x & ?y) => ?x + ?y` in a small text language. The plugin finds the MLIL or HLIL expressions the rules match and reports them, or rewrites the MLIL during analysis so the decompiler shows the simplified code.\n\n## Features\n\n* Rule language: wildcards `?x`, `?x:var`, `?c:const{ne 0, mask 8}` and `?x::32`; C operators with explicit signedness (`u<`, `s>>`, `u/`); `sx`/`zx`/`low`, `rol`/`ror`, loads, stores, calls and phis; `where` conditions over constants and the width `W`; `@ 32` width restrictions (at most 16 widths per rule).\n* Matching tries commuted operands, regroups chains of one operation and accepts common alternative spellings (`2*e`, `e << 1`, `e + e`). It can look through single-use temporaries and through `low`/`zx` width changes.\n* Bundled rules are checked by the test suite at 8, 16, 32 and 64 bits; the soundness guard checks any other width before one fires there. User and file rules are checked when they load while Verify user rules (`il_rewrite.verifyUserRules`) is on: both sides are compared at each width and operand width on random and derived inputs, exhaustively where the inputs are small, and proved with z3 when the optional z3-solver package is installed. A rule that fails is reported with a counterexample and not used. The checks of one load share a work budget that grows with Verification samples (`il_rewrite.verifySamples`, capped at 2000 when a database sets it) and stop when the command is cancelled; a rule they do not reach is reported as not verified and not used.\n* Bundled packs cover opaque predicates, mixed boolean-arithmetic identities and algebraic identities.\n* An opt-in workflow activity, `analysis.plugins.ilRewriteRules`, rewrites the MLIL before HLIL is generated. It waits up to about 5 seconds for user and file rules to be verified, applies only the rules verified by then and logs a warning; Reanalyze with Current Rules verifies the rest.\n\n## Usage\n\n* Plugins > IL Rewrite Rules > Find Simplifications in Current Function: report only, with optional comments; the IL is not changed.\n* Plugins > IL Rewrite Rules > Find Simplifications in Current Function (HLIL): the same on the decompiler output.\n* Plugins > IL Rewrite Rules > Find Simplifications in All Functions: the same for every function, in a cancellable background task.\n* Plugins > IL Rewrite Rules > Rewrite IL of Current Function: turns the rewrite activity on for this function and reanalyzes it.\n* Plugins > IL Rewrite Rules > Restore Original IL of Current Function: turns it off again and reanalyzes the function.\n* Plugins > IL Rewrite Rules > Show IL Rewrites Applied to Current Function: lists what the activity replaced, with the rules that fired.\n* Plugins > IL Rewrite Rules > Reanalyze with Current Rules: reloads the rules from the settings, verifies the user and file rules in a cancellable background task, then reanalyzes every function.\n* Plugins > IL Rewrite Rules > Verify Active Rules: re-checks every active rule and reports counterexamples.\n* Plugins > IL Rewrite Rules > Show Active Rules: lists the active rules, the rejected ones with the reason, and blocked uses.\n* Plugins > IL Rewrite Rules > Test a Rule...: verifies a rule you type and reports where it would apply in the binary.\n* Plugins > IL Rewrite Rules > Test a Rule on Current Function...: the same, limited to the current function.\n* Plugins > IL Rewrite Rules > Export Rules...: writes your rules (or every active rule) to a rules file.\n* Plugins > IL Rewrite Rules > Export Last Findings...: saves the findings of the last report as CSV or JSON.\n* Plugins > IL Rewrite Rules > Remove IL Rewrite Comments: removes the comment lines the plugin wrote and keeps your own text.\n\nAdd your own rules in Settings (`il_rewrite.userRules`) or in a rules file (`il_rewrite.rulesFile`), then run Reanalyze with Current Rules.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "IL Rewrite Rules",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/bb21e3e7-a7b3-4ea8-a7a5-337d6071031f/versions/fb54cd5c-607f-4819-91ea-0e931b21bf19/platforms/4321/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/bb21e3e7-a7b3-4ea8-a7a5-337d6071031f/versions/fb54cd5c-607f-4819-91ea-0e931b21bf19/platforms/4321/download/?notrack=1",
+    "path": "il_rewrite_rules",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:23:59+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/il-rewrite-rules",
+    "subdir": "",
+    "type": [
+      "core",
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Demangles Borland, Delphi and CodeWarrior names",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797215106,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Demangles C++ symbol names from compilers Binary Ninja does not handle itself: Borland C++ / C++Builder, Delphi and Metrowerks CodeWarrior. Itanium (`_Z...`) and Microsoft (`?...`) names are left to Binary Ninja.\n\n## Features\n\n- **Borland C++** (`@Classes@TList@Add$qqrpv` -> `__fastcall Classes::TList::Add(void *)`) and **Delphi**, the same mangling written as Delphi paths (`Classes.TList.Add(Pointer)`). Each binary's names decide which style is used: C++Builder-only names choose C++ signatures, Delphi-only names Delphi paths.\n- **CodeWarrior** (`destroy<PUi>__4rstlFPUiPUi` -> `rstl::destroy<unsigned int*>(unsigned int*, unsigned int*)`), including thunks, anonymous namespaces, static initializers and, optionally, the Metrowerks extension types. The leading underscore that compilers add on 32-bit Windows and Mach-O is handled.\n- **Automatic demangling** while a binary loads, through Binary Ninja's demangler interface: names are shown as the qualified name plus parameter list (`Classes::TList::Add(void *)`). Each name is decided with the names seen so far in the file; plain C identifiers such as `xyz__1a` are left alone.\n- **Types:** a function gets a prototype only when its name encodes the whole calling interface, return type included (CodeWarrior template functions). Borland, Delphi and most CodeWarrior names do not encode the return type, and a function returning a string, interface, Variant, large record or class by value takes a hidden result argument the name does not show.\n- Every command that changes the file is one undo step and is recorded, so it can be reverted later.\n\n## Usage\n\nCommands are under Plugins > Legacy Demangler:\n\n- **Demangle All Symbols** reads all of the binary's names first, renames the symbols that need it and adds the signature comments and types the settings ask for (also to symbols automatic demangling already named).\n- **Demangle Symbol Here** does the same for the symbol at, or referenced from, the selected address.\n- **Look Up Mangled Name...** and **Look Up Mangled Name Here** show every interpretation of a name and the one the commands would choose.\n- **List Mangled Symbols (Preview)** is a dry run: the new name, status, type and comment of every mangled symbol.\n- **Revert Demangled Names** restores the names the commands changed and removes their signature comments and variable types, also after reopening the database (Binary Ninja cannot remove a user prototype, so prototypes stay; use Undo right after a command for those).\n\n## Settings\n\nIn the group Legacy Demangler: each scheme can be turned on and off, Borland Name Style (`auto`, `borland`, `delphi`), the leading underscore of CodeWarrior names (`auto`, `strip`, `keep`), Metrowerks extension types, automatic demangling and its parameter lists, Apply Types from Demangled Names (on), Guess Prototypes Without Return Types (off; wrong for functions with a hidden result argument) and signature comments. Every setting can also be set per file (Open with Options) or project.\n\n## Limitations\n\nWatcom C++ and GNU g++ 2.x names are not demangled; the first release handled them, and its renames can still be reverted. Data symbols get no type. Delphinja by Jordan Wiens also registers a demangler for Borland names; the README's Prior art section describes both and how to use them together. See the README for details and credits.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; expand and correct the Prior art section; split the guard-test phrase literals so the source carries no literal token; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Legacy Demangler",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/1c8a494b-fca9-48a0-9666-3603f8cefae1/versions/614805a3-8d63-4030-a774-87ae7e5ba85f/platforms/4333/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/1c8a494b-fca9-48a0-9666-3603f8cefae1/versions/614805a3-8d63-4030-a774-87ae7e5ba85f/platforms/4333/download/?notrack=1",
+    "path": "legacy_demangler",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:25:06+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/legacy-demangler",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Detect statically linked libraries and their versions, with SBOM export",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797215191,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Detects statically linked libraries and their versions in the binary open in Binary Ninja, from the text, tables and names that those libraries compile in, and exports the result as a report or an SBOM.\n\n## Features\n\n- 122 built-in signatures (compression, crypto, network, text and parsing, databases, image, media, UI, system, embedded and language runtimes), such as zlib, OpenSSL, Mbed TLS, libcurl, SQLite, libpng, FFmpeg, Qt, glibc, FreeRTOS and CPython.\n- Evidence from version banners and build identifiers, the values of version functions the binary defines, characteristic messages (ASCII and UTF-16LE), symbol names, build paths (vcpkg, Conan, Nix) and well-known lookup tables, combined into one confidence per library.\n- Go toolchain, build settings and module dependencies from the build information; Rust crates and the toolchain commit from Cargo source paths; the ESP-IDF version of ESP32 firmware.\n- Reports that link every evidence address; export as JSON, Markdown, CycloneDX 1.5 or SPDX 2.3; evidence tags added in one undo step.\n- Custom signatures from a JSON file, and a command-line scanner for files outside Binary Ninja.\n\n## Usage\n\nRun `Plugins > Library Fingerprint > Scan binary` (or `Scan selection` on a selected range). The report opens when the scan finishes. `Show last report`, `Tag evidence from last report`, `Remove evidence tags`, `Export last report` and `Export built-in signatures...` are in the same menu. Scans run in the background and can be cancelled. Settings are under `Settings > Library Fingerprint`.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.2.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Library Fingerprint",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/d540f0f7-70e6-416f-a3ef-2c941929332a/versions/21af8974-4dd9-435e-bdd3-09b63df3cac3/platforms/4339/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/d540f0f7-70e6-416f-a3ef-2c941929332a/versions/21af8974-4dd9-435e-bdd3-09b63df3cac3/platforms/4339/download/?notrack=1",
+    "path": "library_fingerprint",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:26:31+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/lib-fingerprint",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.2.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Rebuild a PE file from a memory dump using its IAT",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214199,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Rebuild a loadable PE file from the memory image of a module, with an import directory reconstructed from its Import Address Table. Run a packed program under the Binary Ninja debugger until it has unpacked itself, then write the module back out as a PE file whose imports the Windows loader can resolve again.\n\n## Features\n\n- Uses the import directory left in memory (names hooked slots, ordinals and API set DLLs exactly), the IAT scan and redirection stubs traced to their exports.\n- Prefers public DLLs over the implementation DLLs they forward to (ole32 over combase, kernel32 over kernelbase).\n- Rejects lone hits that no code reads and never makes a code section writable.\n- Keeps delay-loaded DLLs delay-loaded, validates base relocations, resets the security cookie, restores Control Flow Guard pointers, reports TLS callbacks and appends the original overlay.\n- Rebuilds and scans any module of the debugged process, or a PE image mapped by hand at an address (its load base found from its relocated pointers), with the entry point you pick.\n- Import override files (per module) to correct slots by hand; reports with clickable addresses.\n\n## Usage\n\n1. Run the program under the debugger to its original entry point.\n2. Right-click the entry point and choose *Plugins > PE Rebuilder > Rebuild PE with Entry Point Here...* (or *Rebuild PE with Current IP as Entry Point...* while paused there) and save the file.\n3. Optionally *Save Module Map from Debugger...* to rebuild the dump later without the debugger.\n\nFor a dump written by another tool, open it as a Raw view, *Load Module Map...* and *Rebuild PE...*. *Scan IAT* shows what a rebuild would import without writing anything. All commands are in the Plugins > PE Rebuilder menu, and the settings are under `Settings > PE Rebuilder`. The [README](https://github.com/y637F9QQ2x/pe-rebuilder#readme) describes the file formats and every setting.\n\n## Prior art\n\nScylla (NtQuery, GPL-3.0) and ImpREC (MackT, freeware) have long done this job on Windows, and pe-sieve (hasherezade, BSD-2-Clause) dumps implanted modules with their imports. PE Rebuilder is a modest, independent helper that follows the same ideas in Binary Ninja, with thanks to their authors. No code from these projects is used; this implementation follows the public PE/COFF specification documentation. PE Rebuilder is not affiliated with or endorsed by these projects.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.3.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "PE Rebuilder",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/e35bafdf-266a-40e6-953e-a859ec6b8801/versions/db667644-22b9-48a0-8e18-b7591bf00f98/platforms/4375/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/e35bafdf-266a-40e6-953e-a859ec6b8801/versions/db667644-22b9-48a0-8e18-b7591bf00f98/platforms/4375/download/?notrack=1",
+    "path": "pe_rebuilder",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:09:59+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/pe-rebuilder",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.3",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Lints plugin.json and READMEs, checks releases, scaffolds tested plugins",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797060822,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Helps plugin authors check a plugin before they publish it. It lints plugin.json together with LICENSE, README.md and requirements.txt the way the Extension Manager and the official release tools read them, checks a README and the release readiness of a plugin repository, and creates new plugin repositories with a test kit that runs without Binary Ninja. The same checks run from a command line, for example in CI.\n\n## Features\n\n- Lint Plugin Folder: the keys, types and length limits of plugin.json, whether license.text matches LICENSE, requirements.txt, and the images and links of the text the Extension Manager shows.\n- Check README: absolute image and link URLs, the first heading, and a usage and a license section.\n- Check Release Readiness: the entry point, the release workflow, and the plugin.json version compared with the versions released at earlier git tags (read from the repository files; no git executable is run).\n- Lint Installed Plugins: one summary row per plugin in the user plugin folder and in the Extension Manager repositories.\n- New Plugin Scaffold: a plugin repository with a pure-Python core, a fake binaryninja module and tests, and optional settings, background task, address command, requirements.txt and CI and release workflows.\n- Each check shows a Markdown report with a PASS/FAIL verdict and one row per finding; Show Rules lists every rule.\n\n## Usage\n\nUse the commands in `Plugins > Author Devkit`: Lint Plugin Folder..., Check README..., Check Release Readiness..., Re-run Last Check, Lint Installed Plugins, New Plugin Scaffold... and Show Rules. The checks run as background tasks that can be cancelled. Settings are under `Settings > Author Devkit`. The same checks run from a shell in the Author Devkit folder, for example `python -m plugin_devkit.core.cli lint PATH`; the README at <https://github.com/y637F9QQ2x/plugin-devkit> documents every command, setting and rule.\n\nThe checks follow the public documentation and behaviour of Vector35/community-plugins (generate_plugininfo.py), Vector35/plugin_actions and Vector35/sample_plugin (all MIT), with thanks to their authors; their tools remain the reference. Author Devkit is a small, independent helper and is not affiliated with or endorsed by Vector 35.\n\n### Changelog\nCancellable background tasks, FIFO-safe file reads, inflate budgets and delta-cycle checks for git packs, reftable record and name caps, linear-time README regexes, a release-tag-misnamed warning and a tag scan cap that keeps the newest version tags, and order-independent directory scans. The bundled SPDX list and license texts are removed (license names are matched by a few identifying words and SPDX by expression form only). plugin.json gains installinstructions, dependencies and a longdescription; the entry point re-raises import errors other than a missing binaryninja; the scaffold writes .gitattributes and pins its CI to the devkit release. README adds Installation, setting keys, Prior art and the test variables.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Author Devkit",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/fa24fddb-b10c-4fe3-9739-73305089aefd/versions/0e5a1a59-da5d-44a9-8468-ba888036fe19/platforms/4387/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/fa24fddb-b10c-4fe3-9739-73305089aefd/versions/0e5a1a59-da5d-44a9-8468-ba888036fe19/platforms/4387/download/?notrack=1",
+    "path": "author_devkit",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-12 07:33:42+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/plugin-devkit",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.1.0",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Deterministic rule-based variable naming",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797214960,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Deterministic, rule-based names for the variables Binary Ninja named automatically (`var_18`, `rax_1`, `arg2`, register names), derived from the High Level IL around them. No language model and no network access: the same function always gets the same names.\n\n## Features\n\n- Nine rules, each with its own setting: entry point parameters (`main`, `WinMain`, `DllMain`, `DriverEntry` ...), function pointers resolved by name (`GetProcAddress`, `dlsym` ...), string variables, arguments named after the parameters they are passed to, return values, structure loads and stores, copies, and optional pointer prefixes.\n- Parameter names from your signature file (C prototypes, optionally with `-> name` for the return value), from Binary Ninja's types of the called functions, and from a built-in list of 577 C library, POSIX and Windows functions.\n- Names you gave and names from the function's prototype are never changed; names from debug information and names Binary Ninja derived itself are kept unless you turn on `renameAnalysisNames`; conflicts get numeric suffixes.\n- Preview with the rule and evidence for every name, apply only the names you select, or rename the variables used on one line.\n- Runs over all functions, or a function and its callees, in a cancellable background task; every command that renames is one undo step, and Reset Quick Rename Names restores the earlier names.\n- Optional automatic run once per file after the initial analysis.\n\n## Usage\n\nUse the commands in `Plugins > Quick Rename` (also in the right-click menu and the command palette): Rename Variables, Rename Variables on This Line, Preview Renames, Apply Selected Renames..., Rename Variables in All Functions, Rename Variables in This Function and Its Callees, Preview Renames in All Functions, Reset Quick Rename Names, Reset Quick Rename Names in All Functions, Check Signature File..., Export Built-in Signatures... and Export Function Model.... Settings are in the Quick Rename group (`quick_rename.*`) and can be set per user, project or file.\n\nThe rules follow the automatic variable renaming that Hex-Rays describes for the IDA Pro decompiler (Igor's tip of the week #76, \"Quick Rename\"), whose name this plugin borrows; Binary Ninja itself names variables after call parameters since version 3.5. Quick Rename is not affiliated with or endorsed by Hex-Rays SA or Vector 35 Inc.\n\n### Changelog\nReplace an em-dash in a test fixture with a plain hyphen; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Quick Rename",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/a73fca8f-4f8e-4596-b0d1-d94888ca836a/versions/783b9f99-7109-451a-813a-3e058071e11b/platforms/4399/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/a73fca8f-4f8e-4596-b0d1-d94888ca836a/versions/783b9f99-7109-451a-813a-3e058071e11b/platforms/4399/download/?notrack=1",
+    "path": "quick_rename",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:22:40+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/quick-rename",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Timestamped filterable log console",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797209533,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Records the messages Binary Ninja logs at or above a minimum level (info by default), with their level, logger, log session, thread, stack trace and a timestamp, and shows them as a filterable plain-text timeline.\n\n## Features\n\n- A bounded in-memory timeline in which every entry keeps a sequence number, its thread id and its stack trace.\n- Filters by level, logger globs, message regular expression, session, thread and time range (for example the last five minutes).\n- Exports to text, CSV, JSON and JSON Lines that open again with the same entries; saved timelines and log files can be opened and filtered too.\n- An optional size-capped log file with numbered backups that is repaired after a crash.\n\n## Usage\n\nUse the commands in `Plugins > Log Timeline`: Show Timeline, Show Timeline for Current View, Show New Entries, Set Filter..., Clear Filter, Pause Capture, Resume Capture, Clear Captured Entries..., Restart Log File, Export, Export for Current View, Open Saved Timeline... and Open Log File History. Reports, exports and imports run in the background with Cancel. Settings are under `Settings > Log Timeline`.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Log Timeline",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/a4de52c6-4c74-4562-8bc9-27ed520c6c48/versions/52d263a0-e0a5-46f9-a7bc-8847955f7f11/platforms/4345/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/a4de52c6-4c74-4562-8bc9-27ed520c6c48/versions/52d263a0-e0a5-46f9-a7bc-8847955f7f11/platforms/4345/download/?notrack=1",
+    "path": "log_timeline",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:52:13+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/log-timeline",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Windows PEB/TEB/PE header types, ntdll prototypes and FS/GS access annotation",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797215688,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Windows NT structure types (PEB, TEB, loader data, KPCR, CONTEXT, exception, security and PE structures), enumerations, ntdll function prototypes and FS/GS access annotation.\n\n## Features\n\n- 32-bit and 64-bit `PEB`, `TEB`, `PEB_LDR_DATA`, `LDR_DATA_TABLE_ENTRY`, `RTL_USER_PROCESS_PARAMETERS`, `KPCR`/`KPRCB`, `CONTEXT`, exception, synchronization, security, `KUSER_SHARED_DATA` and PE (`IMAGE_*`) structures in the Windows 11 24H2 layout, checked member by member against data from the public symbols. On request the PEB, TEB, loader, process-parameter, KPCR and `KUSER_SHARED_DATA` structures follow Windows 7 SP1, 8.1, 10 1507, 10 1809 or 11 22H2 instead. Aliases such as `PEB` and `PTEB` match the view's bitness.\n- The information-class, PE and flag enumerations, so that a call reads `NtQueryInformationProcess(h, ProcessDebugPort, ...)`.\n- About 1500 ntdll prototypes (`Nt*`/`Zw*`, `Rtl*`, `Ldr*`, `Dbg*`, `Etw*`, `Tp*`, `Alpc*`, ...), checked against the export tables and x86 argument sizes of the Windows 11 24H2 ntdll.dll, applied by name to functions and imports and to `GetProcAddress`/`LdrGetProcedureAddress` results with a constant name.\n- A comment and a tag for every FS/GS access naming the TEB (user mode) or KPCR (kernel mode) member it touches, and pointer types for the variables that receive the PEB, the TEB and similar pointers.\n- Direct system-call stubs commented and tagged with their service number, optionally with the Windows 11 24H2 name.\n- PE headers and every data directory typed at any address, laid out as a memory image or as a file, with symbols for import slots, exports and TLS callbacks.\n\n## Usage\n\nUse the commands in `Plugins > NT Types`: Apply ntdll Prototypes, Annotate PEB/TEB Accesses (whole view or current function), Apply Prototype at Address..., Apply PE Header Types at Address..., Define Native Types (PEB/TEB/PE), Define KUSER_SHARED_DATA, Show Type Layout..., List Bundled Prototypes and Remove PEB/TEB Annotations. The longer commands run in the background with Cancel, and each command is one undo step. Settings are under `Settings > NT Types`; `nt_types.windowsBuild` selects the Windows build whose layouts are used.\n\nWith thanks to phnt (MIT, Winsider Seminars & Solutions), from which most of the prototypes are converted, and to the Vergilius Project, whose CC0 rendering of Microsoft's public symbols the older-build layouts follow. Not affiliated with or endorsed by them, Microsoft or Vector 35.\n\n### Changelog\nExpand and correct the Prior art section; bump to 1.1.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "NT Native Types",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/7d5e6757-5d91-4541-a69e-6a488462e1a5/versions/78305a2e-cd91-4dae-b506-a64744a89cec/platforms/4357/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/7d5e6757-5d91-4541-a69e-6a488462e1a5/versions/78305a2e-cd91-4dae-b506-a64744a89cec/platforms/4357/download/?notrack=1",
+    "path": "nt_native_types",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:34:48+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/nt-types",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.1.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Name functions from debug and log strings",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797210385,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Names unnamed functions (sub_401000, FUN_00401000, ...) from the debug and log strings they reference: assertion messages, log prefixes, C++ qualified names and compiler-generated signatures (__FUNCTION__, __PRETTY_FUNCTION__, __FUNCSIG__), Objective-C and Swift function names, __FILE__ paths and bare __func__ identifiers. Works in stripped binaries too.\n\n## Features\n\n- Classifies each string (assertion, log prefix, qualified name or signature, source path, identifier) and scores every candidate name by the strings that support it. Names claimed by many functions, unresolved ties and close competing names are left alone, and a name that already exists in the binary is never reused.\n- Examines the medium level IL of the call sites: a string passed as the function-name argument of an assertion API such as __assert_fail, or in the name slot of a format string, counts more, while an assertion expression counts less. Unnamed logging functions are recognised by how they are called.\n- Follows references into the inside of strings (tail-merged __func__ names, Rust and Go string blobs) and name strings referenced only through data structures such as std::source_location.\n- Renames only functions with an automatic placeholder name; real and user-defined names are never touched.\n\n## Usage\n\nUse the commands in `Plugins > Magic Strings`. Preview function names shows every proposed rename with its score and evidence (changes nothing; addresses are clickable). Apply function names asks for confirmation and renames in one undo step, adding a comment and a tag that name the source string. Explain names for this function (also in the function context menu) shows why a function was or was not named, including every string it references, and Apply name to this function renames just that one. Restore names from the last apply, or Restore all applied names, puts the old names back later. The heavy commands run in the background with Cancel. Settings are under `Settings > Magic Strings` (keys `magic_strings.*`).\n\nPure Python, no network access, no dependencies. With thanks to IDAMagicStrings by Joxean Koret (AGPL-3.0), which inspired this extension, and to autoutils by 404d; no code from either is used, and this extension is not affiliated with or endorsed by them.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.3.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Magic Strings Namer",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/e1410816-1a9f-4f32-a260-a643b04d0f89/versions/53fb8a36-d11a-4e55-bc72-69bf52b24e65/platforms/4351/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/e1410816-1a9f-4f32-a260-a643b04d0f89/versions/53fb8a36-d11a-4e55-bc72-69bf52b24e65/platforms/4351/download/?notrack=1",
+    "path": "magic_strings_namer",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 01:06:25+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/magic-strings",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.3",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Resolve PE ordinal imports to names and types",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797207622,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Names PE imports made by ordinal. When Binary Ninja's PE loader cannot name an import by ordinal, it calls it `Ordinal_<dll>_<n>`; Ordinal Resolver looks the ordinal up in the sources you configure and renames the import (`Ordinal_WS2_32_23` becomes `socket`).\n\n## Features\n\n- Reads ordinal names from map files (JSON, optionally gzip-compressed), COFF import libraries (.lib), module-definition files (.def) and DLLs (their named exports, and ordinal-only exports forwarded by name). A DLL of another architecture than the view is skipped.\n- Renames the IAT slot, the extern symbol and jump thunks of each import, types it from a type library or from an MSVC-mangled name, comments the IAT slot and points its external location at the new name, all in one undo step.\n- Tags the imports that stay unresolved and reports every rename, every unresolved import with the reason, and sources that disagree.\n- Checks names Binary Ninja already gave to imports by ordinal against your maps and can rename the ones that disagree.\n- Exports a map from a DLL (named with its PDB for ordinal-only exports; GUID and age are checked), an import library or a .def file.\n- Records every change in the view, so Revert Resolved Names can undo it later.\n\nNo ordinal maps are bundled: add, for example, the import libraries of your Windows SDK to *Extra ordinal maps*.\n\n## Usage\n\nUse the commands in `Plugins > Ordinal Resolver`: Preview Ordinal Imports, Resolve Ordinal Imports, Resolve Ordinal Imports Using DLL..., Revert Resolved Names and Export Ordinal Map From DLL or Import Library... Resolving runs in the background and can be cancelled. Settings are under `Settings > Ordinal Resolver`. The plugin makes no network connections.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; expand and correct the Prior art section; bump to 1.0.3.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Ordinal Resolver",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/4b1b4db8-22f1-4e4f-820e-a464f80d1e67/versions/30393ab5-cf64-4af5-9994-7e96db04e44f/platforms/4363/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/4b1b4db8-22f1-4e4f-820e-a464f80d1e67/versions/30393ab5-cf64-4af5-9994-7e96db04e44f/platforms/4363/download/?notrack=1",
+    "path": "ordinal_resolver",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:20:22+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/ordinal-resolver",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.3",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Decrypt strings with built-in and custom ciphers",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797207918,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Decodes encrypted or encoded strings in Binary Ninja. You describe the decoder as a recipe - a chain of steps - and String Decoder applies it, scores how plausible each result is and writes the plaintext back.\n\n## Features\n\n- Recipe steps: XOR variants, add/subtract, bit rotation, RC4, AES (ECB, CBC, CFB, OFB, CTR), ChaCha20/XChaCha20, Salsa20/XSalsa20, TEA, XTEA, XXTEA, Base64/32/58/62/85, Ascii85, Z85, hex, escapes, UTF-16, zlib/gzip/raw deflate, LZMA, bzip2, LZNT1, PKCS#7 padding, key derivations (hashes, CryptDeriveKey, PBKDF2) and a small, safe per-byte program.\n- Decodes a selection, a string at an address, a string table, or the strings passed to every call of a string-decryption function (constant, stack-string, thunk and wrapper arguments, per-call keys such as `$arg2`).\n- Scores every result for plausibility and writes comments, tags, optional names and safe in-place patches; decoded text is shown inline in decompiled code.\n- Brute-forces single-byte, combined and repeating multi-byte XOR keys, also jointly over all strings of a decryptor.\n- Reports link to every string and call site; results export to JSON or CSV, and decoders can be saved as profiles.\n\n## Usage\n\nCommands are under `Plugins > String Decoder`. Brute-force one string or the strings of a decryptor first, then run `Decode all calls to this function` inside the decryptor (or `Decode all calls to the called function` on a call of it). The README lists every command, setting and recipe step.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; expand and correct the Prior art section; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "String Decoder",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/4df9a2a6-8a3f-4544-ad2f-6554d9822dfd/versions/cb7961fa-7489-457b-b64b-8a2256609f75/platforms/4405/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/4df9a2a6-8a3f-4544-ad2f-6554d9822dfd/versions/cb7961fa-7489-457b-b64b-8a2256609f75/platforms/4405/download/?notrack=1",
+    "path": "string_decoder",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:25:18+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/string-decoder",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Finds Delphi, BSTR, UNICODE_STRING, std::string and stack strings, also in HLIL",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797215134,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Recognizes strings stored in layouts a plain string search misses, annotates them and renders them in the decompiler.\n\n**Layouts:** Delphi AnsiString / UnicodeString / ShortString literals and RTTI names, 64-bit Free Pascal strings, BSTRs, UNICODE_STRING / ANSI_STRING, PE string tables (RT_STRING), std::string / std::wstring (MSVC, libstdc++, libc++), length-prefixed strings (8/16/32/64-bit, ULEB128), and stack strings built with constant stores.\n\n**Commands** (Plugins > String Recognizers):\n\n* *Scan View* - background scan of the readable segments; adds comments, char arrays and structure types, stores the result and shows a report with clickable addresses. *Scan View (Report Only)* previews without changing anything; *Annotate Last Scan Results* applies the preview later.\n* *Recognize String at Address* - every layout at the cursor, or behind the constants of the instruction there.\n* *Recover Stack Strings*, *Decode Stack Strings...*, *Decode Stack Strings (Auto-Detect)*, *Recover Stack Strings (All Functions)* - rebuild (and decode) the strings a function writes onto its stack.\n* *Decode Selection...* / *Decode Selection (Auto-Detect)* - decode bytes with xor / add / rotate / index / key / 16-bit operations, entered or detected.\n* *Show Last Scan Report*, *Export Last Scan...* (CSV / JSON), *Clear Annotations...*.\n\n**Defaults:** scans look for Delphi literals and RTTI names, UNICODE_STRING / ANSI_STRING and PE string tables; BSTR, ShortString, std::string, heap-string and chain scans are opt-in. The ANSI code page comes from the PE resources unless set. Decompiler rendering is on (pointer and pointer-sized integer constants).\n\n**Annotations:** every comment line starts with `[SR] `; rerunning replaces the plugin's lines and keeps yours. *Clear Annotations...* removes the plugin's comment lines and tags and, if you choose, the data variables it defined that you have not changed and the structure types it defined that nothing else uses. Every command is one undo step.\n\nEverything runs locally; no network access, no telemetry. See the README for the layouts, settings and limits.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; expand and correct the Prior art section; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "String Recognizers",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/2fa5a7e0-6267-4547-9cdf-041a87a26d2d/versions/7eac98a4-b4da-4292-a39a-8ad127707735/platforms/4411/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/2fa5a7e0-6267-4547-9cdf-041a87a26d2d/versions/7eac98a4-b4da-4292-a39a-8ad127707735/platforms/4411/download/?notrack=1",
+    "path": "string_recognizers",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:25:34+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/string-recognizers",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Merge duplicate structs with conflict resolution",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797209747,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Merge duplicate structure definitions, resolve the members on which they disagree, and retype everything that used the merged structures.\n\n## Features\n\n- Finds merge candidates as numbered groups: identical structures, structures with the same layout, and similar structures (different sizes or members, but agreeing member places, compatible types and consistent names), with the score and shared members of each similar group.\n- Compares two structures member by member; typedefs such as DWORD and uint32_t match, and an inline structure equals the same members written out.\n- Merges into the structure you keep with one of three conflict policies (prefer named members, prefer wider members, union on conflict), asked only when members disagree; any conflict can also be resolved individually.\n- Also merges the duplicate structures that the merged ones refer to, in the same step.\n- Retypes members and base structures of other structures, typedefs, data variables, function types, call-site type adjustments and local variables, and removes the merged structures only when nothing refers to them any more.\n- By default shows a preview with every conflict, every place to be retyped and any layout problems, and asks before anything changes; a merge is one undo step and is recorded in the database's merge history.\n\n## Usage\n\nUse the commands in `Plugins > Struct Merge`: Find Duplicate Structures, Compare Structures..., Merge Structures..., Merge Duplicate Group..., Preview Merge..., Apply Previewed Merge and Show Merge History. Merge Into Structure at Cursor... and Compare Structure at Cursor With... (right-click a data variable or expression, then Plugins > Struct Merge) start from the structure under the cursor. Commands run as background tasks with Cancel. Settings are under `Settings > Struct Merge`.\n\nSee README.md for the details, the limitations and the credits to related work.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; split the guard-test phrase literals so the source carries no literal token; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Struct Merge",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/58237759-fd42-400d-a270-597799a0440b/versions/eb0821fd-8844-48ca-b2b8-c7dfc2759cea/platforms/4417/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/58237759-fd42-400d-a270-597799a0440b/versions/eb0821fd-8844-48ca-b2b8-c7dfc2759cea/platforms/4417/download/?notrack=1",
+    "path": "struct_merge",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 00:55:47+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/struct-merge",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Resolve direct and indirect NT syscalls by build",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797210504,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Finds Windows system-call stubs in x64 and x86 code and names their system service numbers (SSNs) with per-build tables that it builds from the ntdll.dll and win32u.dll files you provide.\n\n## Features\n\n- Detects direct and indirect x64 stubs (`syscall`, `int 2Eh`, jumps to a `syscall; ret` gadget), hooked stubs in ntdll-style arrays (the SSN is inferred from clean neighbouring stubs), stubs whose SSN is chosen at run time, Hell's Gate-style SSN resolvers, and x86 `sysenter`, `int 2Eh` and WoW64 stubs.\n- Builds SSN tables from ntdll.dll and win32u.dll files of any Windows version (x64, WoW64 and native x86 numbering) and saves them as a database file that later scans load through the Extra SSN databases setting. No table is bundled: until you add one, findings carry their SSN but no name.\n- Lists every candidate name when builds disagree, with a confidence value, and can restrict naming to one Windows build.\n- Annotates findings with comments and tags, renames `sub_...` stub functions and applies `ntdll.dll` type-library prototypes, all as one undo step, and shows a Markdown report.\n\n## Usage\n\nUse the commands in `Plugins > Syscall Resolver`: Scan Binary, Scan Current Function, Build SSN Table From This View, Load SSN Table From File..., Export SSN Database... and Show SSN Database. Before scanning, add the ntdll.dll / win32u.dll of the targeted Windows version so that SSNs get names. Commands run in the background with Cancel. Settings are under `Settings > Syscall Resolver`.\n\nThe detectors recognize code shapes of published techniques such as Hell's Gate, Halo's Gate and SysWhispers; the README's Prior art section credits their authors with gratitude. This plugin is not affiliated with or endorsed by them.\n\n### Changelog\nMake the timing regression test measure CPU time and scaling instead of wall clock; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Windows Syscall Resolver",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/7142babe-e900-4673-884b-5b924d91cbd2/versions/8abb0f96-929a-4ad2-a79a-39bdc59a4bef/platforms/4429/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/7142babe-e900-4673-884b-5b924d91cbd2/versions/8abb0f96-929a-4ad2-a79a-39bdc59a4bef/platforms/4429/download/?notrack=1",
+    "path": "windows_syscall_resolver",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 01:08:24+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/syscall-resolver",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Structured analysis TODO tracker in BNDB",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797215797,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Keeps a list of work items - things still to analyse, verify, rename or document - inside the Binary Ninja database, so the list travels with the .bndb file and every item leads back to its address and function.\n\n## Features\n\n- Items with a title, an optional address and function, a status (To do, In progress, Done, Won't fix), a priority (Low to Critical), an owner, labels and notes. Each item is stored as its own metadata value, so collaboration snapshots combine changes made to different items.\n- Add, edit, move, re-status and delete items from the right-click menu at an address or a function, or choose them from the whole list; jump to the next or previous open item.\n- Markdown reports of the whole list, the open items, the default owner's items, a label, a function or a selection, with links to the addresses; Search... with field criteria (`status:open priority:high+ label:crypto owner:alice fn:Decrypt`) and Filter....\n- A Work List sidebar with a sortable table of the items, a search box and a context menu.\n- Open items are marked with \"Work List\" tags at their addresses; Sync Tags makes every such tag match the list.\n- Export as CSV, JSON or Markdown, Import Items... from JSON or CSV, and Merge Changes..., a three-way merge of a JSON or CSV file with a conflict report and a preview. The list before a merge, a restore or a clean-up is kept as a backup that Restore Backup... brings back.\n- A scripting API (`import work_list_api`) to add, query and update items.\n\n## Usage\n\nUse the commands in `Plugins > Work List` (also in the right-click menu of the disassembly, graph, IL and linear views, and in the command palette): Add Item Here..., Add Item for Function..., Add General Item..., Edit Item Here..., Set Status Here..., Move Item Here..., Delete Item Here..., Edit Item..., Set Status..., Delete Item..., Set Status of Items in Function..., Go to Item..., Next Open Item, Previous Open Item, Show Work List, Show Open Items, Show My Items, Show Items with Label..., Show Items in Function, Show Items in Selection, Search..., Filter..., Sync Tags, Refresh Function Links, Remove Done Items..., Export > CSV..., Export > JSON..., Export > Markdown..., Import Items..., Merge Changes... and Restore Backup.... The settings (default owner and priority, automatic tags, CSV formula protection) are under `Settings > Work List`.\n\nA small, independent extension that takes up the work-list feature request in [Vector35/binaryninja-api#2373](https://github.com/Vector35/binaryninja-api/issues/2373) and builds on Binary Ninja's own tags. It is not affiliated with or endorsed by Vector 35. See the README for the details.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Work List",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/ba222763-5de0-4ff9-bbc5-d118e9fb30f3/versions/dcce5e4f-e26a-4add-afd8-893d6eaec190/platforms/4441/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/ba222763-5de0-4ff9-bbc5-d118e9fb30f3/versions/dcce5e4f-e26a-4add-afd8-893d6eaec190/platforms/4441/download/?notrack=1",
+    "path": "work_list",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:36:37+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/work-list",
+    "subdir": "",
+    "type": [
+      "helper",
+      "ui"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Unpack UPX-packed PE and ELF binaries",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797215545,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Detects and unpacks UPX-packed PE and ELF files inside Binary Ninja, without external tools, native code or network access. A small, independent Python re-implementation of what `upx -d` does for these formats: for files packed by UPX 3.96, 4.2.4 and 5.3.1 its output was compared with `upx -d` (PE: apart from the recomputed checksum; for PE files packed by 3.96 or 4.2.4 it also keeps what their own `upx -d` drops).\n\n## Features\n\n- Detection: the PackHeader (also with a wiped magic), the ELF block chain, the UPX release that packed the file, and whether it can be unpacked (and if not, why).\n- Decompression: NRV2B, NRV2D and NRV2E, LZMA (also with lc + lp > 4) and DEFLATE.\n- Branch filters for x86, x64, ARM, ARM64, PowerPC and RISC-V code.\n- PE (x86, x64, ARM64): headers, sections and overlay, imports, base relocations, moved exports, resources and --exact files.\n- ELF (32/64-bit, little and big endian): every segment, the data between and after them, and shared libraries with their original DT_INIT.\n- Tampered files: wiped magic, wrong sizes, zeroed block fields and a missing PackHeader (the filter is then guessed from the branch targets and the report says so).\n- A decode transform named UPX.\n\n## Usage\n\nUse the commands in `Plugins > UPX Unpacker`: Detect UPX (a read-only report), Unpack to File..., Unpack and Open..., Mark Original Entry Point (bookmarks it in the still-packed view and goes there) and Clear Annotations (removes everything the plugin added, in one undo step). Detection and unpacking run in a cancellable background task. Settings are under `Settings > UPX Unpacker`.\n\nNot supported: Windows CE (arm/pe), Mach-O, DOS and kernel formats, the CL1B, ZSTD and BZIP2 methods, and Android --android-shlib libraries.\n\n## Credits\n\nUPX, by Markus F.X.J. Oberhumer, Laszlo Molnar and John F. Reiser, defines the packed format, and `upx -d` remains the authoritative unpacker. No UPX code is used, and this plugin is not affiliated with or endorsed by the UPX authors.\n\n### Changelog\nHarden parsers and adapters against hostile input with bounded limits, typed parse errors and cancellable background work; bump to 1.0.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "UPX Unpacker",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/c078e4b7-7b02-4680-8174-ea1581fa6994/versions/84c246f3-d844-4625-9d72-0f393e2d8802/platforms/4435/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/c078e4b7-7b02-4680-8174-ea1581fa6994/versions/84c246f3-d844-4625-9d72-0f393e2d8802/platforms/4435/download/?notrack=1",
+    "path": "upx_unpacker",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:32:25+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/upx-unpacker",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.0.2",
+    "view_only": false
+  },
+  {
+    "api": [
+      "python3"
+    ],
+    "author": "Kazuma Matsumoto",
+    "dependencies": "",
+    "description": "Cross-references classified by access type",
+    "installinstructions": {},
+    "is_paid": false,
+    "lastUpdated": 1797215926,
+    "license": {
+      "name": "MIT",
+      "text": "MIT License\n\nCopyright (c) 2026 Kazuma Matsumoto\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    "longdescription": "Lists the cross-references to a data variable (whole, or one field of it), a function, a selected address range or a member of a structure type, and tells how each one uses its target: read, write, address taken, call, or unknown when it cannot be classified.\n\n## Features\n\n- Classifies each reference from the IL of the referencing instruction (MLIL, then LLIL; HLIL field accesses for structure members) and names the accessed field or array element and the access width. Addresses built by several instructions can be resolved through Binary Ninja's data flow.\n- Finds the accesses to a structure member through any pointer typed as the structure (`p->timeout = 5` is a write), from a type and member list or from the field under the cursor.\n- Colors the referencing instructions by access kind. The highlights are recorded in the database, so they can be cleared again, for one target or all at once.\n- A filter dialog selects access kinds, functions, offsets or fields and expression text; results are shown as a report, highlighted, or exported to JSON or CSV.\n- Finds the uses of enumeration members in disassembly, MLIL, HLIL switch cases and data variables, including constants that OR several flags together.\n\n## Usage\n\nRun the commands from `Plugins > Xref Inspector` or the command palette: Show References Here, Show References Here (Filter)..., Show References to Selection, Highlight References Here, Clear Highlights Here, Clear All Highlights, Export References Here..., Export References to Selection..., Show Type Field References..., Find Enum Member Uses..., Find Enum Member Uses (Filter)... and Export Enum Member Uses.... Searches run as cancellable background tasks. Settings are under `Settings > Xref Inspector`.\n\n### Changelog\nSplit the guard-test phrase literals so the source carries no literal token; bump to 1.1.2.",
+    "minimumbinaryninjaversion": 10601,
+    "name": "Xref Inspector",
+    "packageShortUrl": "https://extensions.binary.ninja/v1/extensions/28b4e0a2-ec79-4a8b-bee3-dcbfc3dd343d/versions/860c0591-f7b1-4885-b68d-b2249247786d/platforms/4447/download/",
+    "packageUrl": "https://extensions.binary.ninja/v1/extensions/28b4e0a2-ec79-4a8b-bee3-dcbfc3dd343d/versions/860c0591-f7b1-4885-b68d-b2249247786d/platforms/4447/download/?notrack=1",
+    "path": "xref_inspector",
+    "platforms": [
+      "Darwin",
+      "Linux",
+      "Windows"
+    ],
+    "pluginmetadataversion": 2,
+    "projectData": {
+      "stargazers_count": 0,
+      "updated_at": "2026-12-14 02:38:46+00:00"
+    },
+    "projectUrl": "https://github.com/y637F9QQ2x/xref-inspector",
+    "subdir": "",
+    "type": [
+      "helper"
+    ],
+    "version": "1.1.2",
     "view_only": false
   }
 ]
