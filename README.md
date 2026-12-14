@@ -21,7 +21,7 @@
 | [Binary Ninja Ollama](https://github.com/ahaggard2013/binaryninja-ollama)|Austin Haggard|Binary Ninja Ollama integrates with your own locally hosted ollama server to rename functions and variables with AI|2024-10-09|architecture, binaryview, core, helper, ui|python3|MIT |
 | [Binary Ninja Type Manager](https://github.com/Ayrx/binja-typemanager)|Terry Chia|Manage custom type libraries.|2021-01-30|helper|python3|MIT |
 | [Binary Ninja Wrapped](https://github.com/psifertex/bnwrap)|Jordan Wiens|Shows statistics about your Binary Ninja usage. Also includes a 'Time Wasted Debugging' timer widget for the status bar (disabled by default, enable in settings).|2026-07-09|ui|python3|MIT |
-| [BinAssist](https://github.com/jtang613/BinAssist)|Jason Tang|A plugin that provides LLM helpers to explain code and assist in RE.|2026-12-04|ui, helper|python3|MIT |
+| [BinAssist](https://github.com/jtang613/BinAssist)|Jason Tang|A plugin that provides LLM helpers to explain code and assist in RE.|2026-12-06|ui, helper|python3|MIT |
 | [BinAssistMCP](https://github.com/jtang613/BinAssistMCP)|Jason Tang|Comprehensive MCP server for Binary Ninja with dual transport support (SSE and STDIO)|2026-08-31|binaryview, helper, ui|python3|MIT |
 | [binja delink](https://github.com/alecnunn/binja_delink)|Alec Nunn|Plugin that splits up PEs and ELFs into individual object files per-function|2026-09-23|helper|python3|Unlicense |
 | [Binja Diff](https://github.com/matteyeux/binja-diff/)|matteyeux|A Binary Ninja plugin for side-by-side binary diffing, powered by QBinDiff.|2026-08-18|analysis, helper|python3|Apache 2.0 |
@@ -53,7 +53,7 @@
 | [bntextviews](https://github.com/0cyn/bntextviews)|0cyn|.md and .json viewer|2026-09-26|ui, binaryview|python3|0cyn |
 | [Call Shellcode](https://github.com/lwerdna/call_shellcode)|lwerdna|Add "call shellcode" menu option which executes highlighted bytes.|2021-04-03|helper|python2, python3|Unlicense |
 | [Callgraph](https://github.com/psifertex/callgraph)|Josh Watson / Jordan Wiens|Callgraph generator for called or calling funcs|2022-04-20|ui|python3|MIT |
-| [Calltree](https://github.com/elbiazo/calltree)|Eric Biazo|Generates calltree. Alternative view for callgraph|2026-07-04|binaryview, helper, ui|python3|MIT |
+| [Calltree](https://github.com/elbiazo/calltree)|Eric Biazo|Generates calltree. Alternative view for callgraph|2026-11-18|binaryview, helper, ui|python3|MIT |
 | [capa explorer](https://github.com/xusheng6/capa-explorer-binja)|xusheng6|capa explorer is a Binary Ninja UI plugin that integrates the FLARE team's open-source capa framework with Binary Ninja|2026-07-22|analysis, helper|python3|Apache 2.0 |
 | [Char Arrays](https://github.com/elbee-cyber/analyze_char_arrays)|elbee|Displays char arrays by analyzing their use in functions|2023-01-18|binaryview, helper|python3|MIT |
 | [CheckSecBN](https://github.com/NicoleFaye/CheckSecBN)|NicoleFaye|A static, Narly/checksec-style exploit-mitigation reporter for Binary Ninja.|2026-08-25|helper|python3|MIT |
@@ -118,7 +118,7 @@
 | [hexfiles](https://github.com/toolCHAINZ/hexfiles)|toolCHAINZ|A simple loader for Motorola SREC, Intel HEX, and TI-TXT files.|2024-04-09|binaryview|python3|MIT |
 | [HLIL Dump](https://github.com/atxsinn3r/BinjaHLILDump)|atxsinn3r|Dumps HLIL code to a directory|2020-06-07|helper|python2, python3|BSD-3-Clause |
 | [Hyara](https://github.com/hyuunnn/Hyara)|Hyun Yi|YARA rule making tool for Binary Ninja, Cutter, and IDA|2023-11-13|ui|python2, python3|MIT |
-| [Ibis](https://github.com/jonpalmisc/ibis)|jonpalmisc|Segment-accurate iBoot/SecureROM loader|2026-09-14|binaryview|python3|BSD 3-Clause |
+| [Ibis](https://github.com/jonpalmisc/ibis)|jonpalmisc|Segment-accurate iBoot/SecureROM loader|2026-11-21|binaryview|python3|BSD 3-Clause |
 | [iBoot64 Loader](https://github.com/BlackwingHQ/iBoot64Binja)|Blackwing Intelligence|Binary View for loading iBoot, SecureROM, etc. firmware|2020-10-01|binaryview|python3|MIT |
 | [iBootLoader](https://github.com/EliseZeroTwo/iBoot-Binja-Loader)|EliseZeroTwo|iBoot/SecureROM Loader|2023-02-24|binaryview, helper|python3|ISC |
 | [IDC Importer](https://github.com/Cryptogenic/idc_importer)|SpecterDev|Allows users to import idc database dumps from IDA into Binary Ninja.|2022-10-13|helper|python3|MIT |
@@ -157,6 +157,7 @@
 | [NativeAOT](https://github.com/YungBinary/binja-nativeaot)|YungBinary|Recover .NET Native AOT metadata in Binary Ninja — type hierarchy, virtual methods, and string literals from symbol-stripped binaries.|2026-08-04|analysis, binaryview, platform|python3|MIT |
 | [NEC850 Architecture](https://github.com/Accenture/NEC850_Architecture)|Accenture (Martin Petran)|Architecture plugin for Renesas RH850/V850 family of processors.|2025-01-22|architecture|C++|Apache-2.0 |
 | [Notepad](https://github.com/jonpalmisc/bn-notepad)|Jon Palmisciano|A notepad for taking notes inside Binary Ninja.|2021-04-19||python3|MIT |
+| [Notes](https://github.com/0cyn/notes)|0cyn|Obsidian-inspired Markdown Notes saved on BinaryView, w/ HLIL embedding/linking, multi-note support, and a lot of modern UI polish|2026-11-09|ui, helper|python3|MIT |
 | [Obfuscation Analysis](https://github.com/mrphrazer/obfuscation_analysis)|Tim Blazytko, Nicolò Altamura|Analyze and simplify obfuscated code|2026-05-20|helper|python3|GPL-2.0 |
 | [Obfuscation Detection](https://github.com/mrphrazer/obfuscation_detection)|Tim Blazytko|Automatically detect obfuscated code and other interesting code constructs|2026-05-20|helper|python3|GPL-2.0 |
 | [Opaque Predicates Detective](https://github.com/yellowbyte/opaque-predicates-detective)|Yu-Jye Tung|detect opaque predicates|2021-04-10|helper|python2, python3|MIT |
@@ -207,6 +208,7 @@
 | [Tag Team](https://github.com/psifertex/tagteam)|psifertex|Tags functions using emoji for a number of interesting characteristics|2021-03-12|helper|python3|Apache-2.0 |
 | [TE Loader](https://github.com/zznop/te-loader)|Brandon Miller|Binary Ninja plugin for loading EFI Terse Executable files|2024-02-28|architecture|python3|MIT |
 | [themida-unmutate-bn](https://github.com/ergrelet/themida-unmutate-bn)|Erwan Grelet|Static deobfuscator for Themida, WinLicense and Code Virtualizer 3.x's mutation-based obfuscation.|2024-07-28|helper|python3|GPL-3.0-or-later |
+| [Threatray](https://github.com/cod3nym/threatray-binja)|Jonathan Peters|This community plugin integrates Threatray functionalities directly into Binary Ninja.|2026-11-18|helper||MIT |
 | [Translation Plugin](https://github.com/psifertex/translation-plugin)|psifertex|Translate strings and symbols|2025-09-26|helper|python3|MIT |
 | [Type Oxidizer](https://github.com/austinzwile/TypeOxidizer)|austinzwile / azw|TypeOxidizer converts the C-Style types in your HLIL / decompilation to their Rust equivalents for easier reading / interpretation and shorter decompilation.|2025-02-24|binaryview, helper, ui|python3|MIT |
 | [TypeLib Exporter](https://github.com/SmoothHacker/TypeLib-Exporter)|SmoothHacker|This plugin compiles exported functions and its corresponding types into a type library. Type libraries can also be applied to existing bndbs through this plugin.|2025-12-31|binaryview, helper, ui|python3|MIT |
