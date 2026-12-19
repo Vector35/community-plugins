@@ -16,7 +16,7 @@
 | [ar (.a) archive container transform](https://github.com/ArcaneNibble/binja-ar)|ArcaneNibble|Plugin for ar (.a) archives of object files|2025-12-21|binaryview|python3|BSD-0-clause |
 | [arborist](https://github.com/9hozt/arborist)|ghozt|Binary Ninja plugin that rebuilds a plausible source tree from the __FILE__ path strings passed to a logging or assert function.|2026-10-06|helper|python3|MIT |
 | [Ariadne](https://github.com/seeinglogic/ariadne)|Mark Griffin (@seeinglogic)|Browser-based interactive graph for viewing callgraph, static analysis, and coverage information|2025-02-15|helper, ui|python3|MIT |
-| [Author Devkit](https://github.com/y637F9QQ2x/plugin-devkit)|Kazuma Matsumoto|Lints plugin.json and READMEs, checks releases, scaffolds tested plugins|2026-12-12|helper|python3|MIT |
+| [Author Devkit](https://github.com/y637F9QQ2x/plugin-devkit)|Kazuma Matsumoto|Lints plugin.json and READMEs, checks releases, scaffolds tested plugins|2026-12-15|helper|python3|MIT |
 | [Auto Enum](https://github.com/junron/auto-enum)|Lam Jun Rong|Automatically set enums for standard functions|2025-01-16|helper|python3|MIT |
 | [Auto Utils](https://github.com/404d/autoutils)|404'd|Various auto analysis utilities|2020-12-12|helper|python3|MIT |
 | [Autosave](https://github.com/y637F9QQ2x/autosave)|Kazuma Matsumoto|Periodic database autosave with rolling backups|2026-12-14|helper|python3|MIT |
@@ -57,7 +57,7 @@
 | [bntextviews](https://github.com/0cyn/bntextviews)|0cyn|.md and .json viewer|2026-09-26|binaryview, ui|python3|0cyn |
 | [Boilerplate Hider](https://github.com/y637F9QQ2x/boilerplate-hider)|Kazuma Matsumoto|Hide stack-cookie, canary, CFG-check and stack-probe lines in HLIL|2026-12-14|helper|python3|MIT |
 | [Byte Atlas](https://github.com/y637F9QQ2x/byte-atlas)|Kazuma Matsumoto|Hilbert curve and entropy binary visualization|2026-12-14|helper|python3|MIT |
-| [Call Paths](https://github.com/y637F9QQ2x/call-paths)|Kazuma Matsumoto|Finds bounded call paths between functions|2026-12-12|helper|python3|MIT |
+| [Call Paths](https://github.com/y637F9QQ2x/call-paths)|Kazuma Matsumoto|Finds bounded call paths between functions|2026-12-14|helper|python3|MIT |
 | [Call Shellcode](https://github.com/lwerdna/call_shellcode)|lwerdna|Add "call shellcode" menu option which executes highlighted bytes.|2021-04-03|helper|python2, python3|Unlicense |
 | [Callgraph](https://github.com/psifertex/callgraph)|Josh Watson / Jordan Wiens|Callgraph generator for called or calling funcs|2022-04-20|ui|python3|MIT |
 | [Calltree](https://github.com/elbiazo/calltree)|Eric Biazo|Generates calltree. Alternative view for callgraph|2026-11-18|binaryview, helper, ui|python3|MIT |
@@ -68,7 +68,7 @@
 | [ClassyPP](https://github.com/CySHell/ClassyPP)|CyShell|Parse and extract class information from MSVC x86 32\64 bit C++ binaries.|2023-06-06|binaryview|python3|MIT |
 | [Clean Tricks](https://github.com/janbbeck/CleanTricks)|Jan Beck|This plugin removes some simple known obfuscation techniques to cut down on the tedium.|2020-06-08|architecture, binaryview, core, helper, ui|python3|MIT |
 | [Code Mode MCP Server](https://github.com/akrutsinger/binja-codemode-mcp)|Austyn Krutsinger|MCP server for LLM-assisted reverse engineering via code execution|2026-09-21|helper|python3|MIT |
-| [COM GUID Resolver](https://github.com/y637F9QQ2x/com-guid-resolver)|Kazuma Matsumoto|Name COM GUIDs and type COM interface pointers|2026-12-14|helper|python3|MIT |
+| [COM GUID Resolver](https://github.com/y637F9QQ2x/com-guid-resolver)|Kazuma Matsumoto|Name COM GUIDs and type COM interface pointers|2026-12-15|helper|python3|MIT |
 | [Comments Viewer](https://github.com/matteyeux/comments-viewer)|matteyeux|Binary Ninja comments viewer|2022-05-27|ui|python3|MIT |
 | [CommentsAndSymbols](https://github.com/moval0x1/CommentsAndSymbols)|moval0x1|Show comments and symbols renamed during the analysis process.|2024-02-20|binaryview, ui|python3|MIT |
 | [Container Formats Pack](https://github.com/y637F9QQ2x/container-pack)|Kazuma Matsumoto|Identifies and extracts entries from archive, firmware and installer containers|2026-12-14|helper|python3|MIT |
@@ -76,14 +76,14 @@
 | [CoolTypeOxidizer](https://github.com/unknowntrojan/binja_cooltypeoxidizer)|unknowntrojan|Provides a render layer that visually replaces C-style numeric types in HLIL with their Rust equivalents at zero runtime cost. (int64_t => i64)|2025-08-29|binaryview, helper, ui|python3|AGPLv3 |
 | [Copy as Deeplink](https://github.com/pathtofile/binja_plugin_copy_deeplink)|pathtofile|Creates a deeplink to the current address and adds it to the clipboard|2025-05-18|helper|python3|MIT |
 | [Copy As YARA](https://github.com/ald3ns/copy-as-yara)|alden (@birchb0y)|Let's you copy sections of disassembly formatted for YARA.|2025-04-14|helper|python3|MIT |
-| [Coverage Explorer](https://github.com/y637F9QQ2x/coverage-explorer)|Kazuma Matsumoto|Code coverage overlay with set algebra|2026-12-14|helper|python3|MIT |
+| [Coverage Explorer](https://github.com/y637F9QQ2x/coverage-explorer)|Kazuma Matsumoto|Code coverage overlay with set algebra|2026-12-15|helper|python3|MIT |
 | [cryptoscan](https://github.com/Rami114/cryptoscan)|Ben Pottier|A plugin to detect several common crypto constructs and magic vars.|2023-09-22|binaryview, ui|python2, python3|MIT |
 | [ctypes Export](https://github.com/jordan9001/ctypes_export)|Jordan Whitehead|Export types definitions as ctypes structures|2024-06-24|helper|python3|MIT |
 | [Custom Context](https://github.com/psifertex/custom_context/)|Jordan Wiens|Add custom actions to the context menu|2026-05-26|ui|python3|MIT |
 | [Dataflow Labels](https://github.com/y637F9QQ2x/dataflow-labels)|Kazuma Matsumoto|User-defined taint propagation over SSA|2026-12-14|helper|python3|MIT |
 | [DBG Loader](https://github.com/gamozolabs/coff_nm)|Gamozo Labs, LLC|Load old COFF .dbg files as well as CAB-ed .db_ files!|2021-11-15|helper|python3|MIT |
 | [decomp2dbg](https://github.com/mahaloz/decomp2dbg)|Zion Basque (@mahaloz)|Adds support for Binary Ninja decompilation in your debugger, curently only supports GDB|2026-07-14|core|python3|BSD 2-clause |
-| [Deep Search](https://github.com/y637F9QQ2x/deep-search)|Kazuma Matsumoto|Hex, YARA, regex, text, integer and IL/Pseudo C search with clickable reports|2026-12-12|helper|python3|MIT |
+| [Deep Search](https://github.com/y637F9QQ2x/deep-search)|Kazuma Matsumoto|Hex, YARA, regex, text, integer and IL/Pseudo C search with clickable reports|2026-12-14|helper|python3|MIT |
 | [DeGObfuscate](https://github.com/kryptoslogic/binja_degobfuscate)|Jamie Hankins|De-obfuscates strings inside of obfuscated Go binaries|2020-12-02|helper|python3|MIT |
 | [Delphi Mapper](https://github.com/CTM1/BinjaDelphiMapper)|Claudio Teixeira|A plugin that renames Delphi functions according to a .map file produced by IDR.|2024-01-11|binaryview|python2, python3|MIT |
 | [Delphi VMT Analyzer](https://github.com/ImNotAVirus/delphi_ninja)|ImNotAVirus|Find Delphi VMTs and generate their structures|2022-02-21|helper|python3|MIT |
@@ -93,7 +93,7 @@
 | [devi](https://github.com/murx-/devi_binja)|@_murks|devi - DEvirtualize VIrtual calls in C++ binaries|2020-11-04|helper, ui|python3|MIT |
 | [dewolf Decompiler](https://github.com/fkie-cad/dewolf)|fkie-cad|Research Decompiler to generate a C-like function representation|2026-07-11|helper, ui|python3|LGPL-2.1 |
 | [Discord Integration](https://github.com/psifertex/discordpresence)|psifertex|Enables Discord Rich Presence Integration for Binary Ninja|2025-05-23|helper|python3|MIT |
-| [Driver Triage](https://github.com/y637F9QQ2x/driver-triage)|Kazuma Matsumoto|Recovers WDM/KMDF dispatch routines and IOCTL codes and flags IOCTL risks|2026-12-12|helper|python3|MIT |
+| [Driver Triage](https://github.com/y637F9QQ2x/driver-triage)|Kazuma Matsumoto|Recovers WDM/KMDF dispatch routines and IOCTL codes and flags IOCTL risks|2026-12-14|helper|python3|MIT |
 | [droog](https://github.com/amtal/droog)|amtal|PDF Reference Opcodes Or reGisters. Like IDA's FRIEND/AMIE or Ghidra's "Processor Manual..." right-click menu.|2024-06-24|helper|python3|AGPL-3.0 |
 | [DUMB](https://github.com/toolCHAINZ/DUMB)|toolCHAINZ|DUMB: An Example Architecture for Binary Ninja|2020-03-01|architecture, binaryview|python3|MIT |
 | [EFI Inspector](https://github.com/zznop/efi-inspector)|Brandon Miller|Binary Ninja plugin for inspecting UEFI firmware images|2024-02-28|helper|python3|MIT |
@@ -146,7 +146,7 @@
 | [Improved Gameboy Architecture](https://github.com/samrussell/binja-gameboy)|Sam Russell (@samrussell)|A loader and diassembler for Game Boy ROMs.|2024-03-28|architecture, binaryview|python3|MIT |
 | [Instruction Slicer](https://github.com/c3r34lk1ll3r/Instruction_Slicer)|Andrea Ferraris|Forward and backward instruction slicer|2020-11-25|helper|python2, python3|MIT |
 | [Intel 8086 Architecture](https://github.com/whitequark/binja-i8086)|whitequark|A plugin providing the 16-bit Intel architecture.|2019-09-04|arch|python2, python3|BSD-0-clause |
-| [IOC Harvester](https://github.com/y637F9QQ2x/ioc-harvester)|Kazuma Matsumoto|Extract and validate IOCs from binary strings|2026-12-13|helper|python3|MIT |
+| [IOC Harvester](https://github.com/y637F9QQ2x/ioc-harvester)|Kazuma Matsumoto|Extract and validate IOCs from binary strings|2026-12-14|helper|python3|MIT |
 | [IoC Ninja](https://github.com/CX330Blake/ioc_ninja)|CX330|IoC Ninja is a Binary Ninja plugin that can improve the QoL of malware analysts.|2025-11-18|binaryview, core, helper, ui|python3|MIT |
 | [JMPscare](https://github.com/fgsect/JMPscare-binja)|Lukas Seidel|Fuzzing Introspection for use with the JMPscare Toolkit.|2022-12-07|binaryview, core, helper, ui|python3|MIT |
 | [JNIAnalyzer](https://github.com/Ayrx/binja-JNIAnalyzer)|Terry Chia (Ayrx)|Analysis scripts for Binary Ninja to work with Android NDK libraries.|2022-03-27|helper|python3|MIT |
@@ -155,13 +155,13 @@
 | [kallsyms](https://github.com/zznop/bn-kallsyms)|Brandon Miller|Parses output from /proc/kallsyms and applies symbols to the corresponding kernel BN database|2022-01-30|helper|python3|MIT |
 | [keypatch](https://github.com/lwerdna/keypatch_binja)|lwerdna|Remake of keypatch plugin for Binary Ninja|2024-01-25|helper, ui|python3|Unlicense |
 | [Leak Audit](https://github.com/Vector35/Leak-Audit)|Vector 35 Inc|A debugging tool for Binary Ninja plugin developers to detect and diagnose memory leaks related to BinaryView objects.|2025-11-11|helper|python3|Apache-2.0 |
-| [Legacy Demangler](https://github.com/y637F9QQ2x/legacy-demangler)|Kazuma Matsumoto|Demangles Borland, Delphi and CodeWarrior names|2026-12-14|helper|python3|MIT |
+| [Legacy Demangler](https://github.com/y637F9QQ2x/legacy-demangler)|Kazuma Matsumoto|Demangles Borland, Delphi and CodeWarrior names|2026-12-15|helper|python3|MIT |
 | [Library Fingerprint](https://github.com/y637F9QQ2x/lib-fingerprint)|Kazuma Matsumoto|Detect statically linked libraries and their versions, with SBOM export|2026-12-14|helper|python3|MIT |
 | [Lighthouse](https://github.com/gaasedelen/lighthouse)|Markus Gaasedelen|A Coverage Explorer for Reverse Engineers|2024-02-05|helper|python3|MIT |
-| [Log Timeline](https://github.com/y637F9QQ2x/log-timeline)|Kazuma Matsumoto|Timestamped filterable log console|2026-12-14|helper|python3|MIT |
+| [Log Timeline](https://github.com/y637F9QQ2x/log-timeline)|Kazuma Matsumoto|Timestamped filterable log console|2026-12-15|helper|python3|MIT |
 | [logrn](https://github.com/sum-catnip/logrn)|catnip|binary ninja plugin for abusing logging functions|2021-03-09|helper|python3|MIT |
 | [LoongArch64](https://github.com/noah0x1/LoongArch64-Binary-Ninja-Binja-Plug-in)|Noah1|LoongArch64 Binary Ninja|2026-09-28|architecture|python3|MIT |
-| [Magic Strings Namer](https://github.com/y637F9QQ2x/magic-strings)|Kazuma Matsumoto|Name functions from debug and log strings|2026-12-14|helper|python3|MIT |
+| [Magic Strings Namer](https://github.com/y637F9QQ2x/magic-strings)|Kazuma Matsumoto|Name functions from debug and log strings|2026-12-15|helper|python3|MIT |
 | [Main Finder](https://github.com/y637F9QQ2x/entry-finder)|Kazuma Matsumoto|Find main, WinMain, DllMain and DriverEntry|2026-12-14|helper|python3|MIT |
 | [MCP Server](https://github.com/MCPPhalanx/binaryninja-mcp)|Known Rabbit|MCP Server for Binary Ninja.|2025-05-11|helper, ui|python3|Apache-2.0 |
 | [MCRIT](https://github.com/familiary/mcrit-plugin)|danielplohmann|Connects Binary Ninja to an MCRIT server. MCRIT (MinHash-based Code Relationship & Investigation Toolkit) is a framework for code similarity analysis.|2026-10-15|helper, ui|python3|GPLv3 |
@@ -169,7 +169,7 @@
 | [Minidump Loader](https://github.com/redthing1/binja_minidump)|redthing1|Minidump Loader for Binary Ninja|2025-05-09|binaryview, core, ui|python3|MIT |
 | [Mixed Boolean-Arithmetic (MBA) Deobfuscator](https://github.com/bliutech/mbased)|Benson Liu|Automatically simplify mixed boolean-arithmetic (MBA) obfuscation expressions.|2026-09-13|helper|python3|MIT |
 | [MobiCore Loader Format](https://github.com/v-rzh/mclf-binja-loader)|vrzh|Loader for MobiCore trustlets and secure drivers.|2024-07-19|binaryview, helper|python3|MIT |
-| [Mole](https://github.com/cyber-defence-campus/mole)|Damian Pfammatter and Sergio Paganoni|Uncover interesting paths using static backward slicing|2026-10-22|helper, ui|python3|Apache-2.0 |
+| [Mole](https://github.com/cyber-defence-campus/mole)|Damian Pfammatter and Sergio Paganoni|Uncover interesting paths using static backward slicing|2026-12-17|helper, ui|python3|Apache-2.0 |
 | [Moon Analyzer](https://github.com/redthing1/binja_moonanalyzer)|redthing1|Analyze things on the Moon|2026-01-29|binaryview, core, ui|python3|MIT |
 | [Motorola 68k Architecture Plugin](https://github.com/galenbwill/binaryninja-m68k)|Galen Williamson|A disassembler and lifter for the Motorola 68k architecture.|2022-06-10|architecture|python3|MIT |
 | [msp430 Architecture](https://github.com/joshwatson/binaryninja-msp430)|Josh Watson|MSP430 Architecture Plugin for Binary Ninja|2022-02-02|architecture|python3|MIT |
@@ -183,17 +183,18 @@
 | [NEC850 Architecture](https://github.com/Accenture/NEC850_Architecture)|Accenture (Martin Petran)|Architecture plugin for Renesas RH850/V850 family of processors.|2025-01-22|architecture|C++|Apache-2.0 |
 | [Notepad](https://github.com/jonpalmisc/bn-notepad)|Jon Palmisciano|A notepad for taking notes inside Binary Ninja.|2021-04-19||python3|MIT |
 | [Notes](https://github.com/0cyn/notes)|0cyn|Obsidian-inspired Markdown Notes saved on BinaryView, w/ HLIL embedding/linking, multi-note support, and a lot of modern UI polish|2026-11-09|helper, ui|python3|MIT |
-| [NT Native Types](https://github.com/y637F9QQ2x/nt-types)|Kazuma Matsumoto|Windows PEB/TEB/PE header types, ntdll prototypes and FS/GS access annotation|2026-12-14|helper|python3|MIT |
+| [NT Native Types](https://github.com/y637F9QQ2x/nt-types)|Kazuma Matsumoto|Windows PEB/TEB/PE header types, ntdll prototypes and FS/GS access annotation|2026-12-15|helper|python3|MIT |
 | [Obfuscation Analysis](https://github.com/mrphrazer/obfuscation_analysis)|Tim Blazytko, Nicolò Altamura|Analyze and simplify obfuscated code|2026-05-20|helper|python3|GPL-2.0 |
 | [Obfuscation Detection](https://github.com/mrphrazer/obfuscation_detection)|Tim Blazytko|Automatically detect obfuscated code and other interesting code constructs|2026-05-20|helper|python3|GPL-2.0 |
 | [Opaque Predicates Detective](https://github.com/yellowbyte/opaque-predicates-detective)|Yu-Jye Tung|detect opaque predicates|2021-04-10|helper|python2, python3|MIT |
 | [OpenAI GPT3](https://github.com/WhatTheFuzz/binaryninja-openai)|Sean Deaton (@WhatTheFuzz)|Queries OpenAI's GPT3 to determine what a given function does.|2024-04-17|helper|python3|MIT |
-| [Ordinal Resolver](https://github.com/y637F9QQ2x/ordinal-resolver)|Kazuma Matsumoto|Resolve PE ordinal imports to names and types|2026-12-14|helper|python3|MIT |
+| [Ordinal Resolver](https://github.com/y637F9QQ2x/ordinal-resolver)|Kazuma Matsumoto|Resolve PE ordinal imports to names and types|2026-12-15|helper|python3|MIT |
 | [Original Xbox Executable Loader](https://github.com/xclusivor/binaryninja-xbe)|xclusivor|Loader for Original Xbox Executables|2023-11-13|binaryview|python3|MIT |
-| [Patch Ledger](https://github.com/y637F9QQ2x/patch-ledger)|Kazuma Matsumoto|Track, group, toggle and export byte patches|2026-12-14|helper, ui|python3|MIT |
+| [OSA Script (AppleScript bytecode)](https://github.com/psifertex/bnosa)|psifertex|Loader, disassembler and LLIL lifter for compiled AppleScript (.scpt, FasdUAS) bytecode, including run-only scripts.|2026-12-19|architecture, binaryview|python3|MIT |
+| [Patch Ledger](https://github.com/y637F9QQ2x/patch-ledger)|Kazuma Matsumoto|Track, group, toggle and export byte patches|2026-12-15|helper, ui|python3|MIT |
 | [pd-ninja](https://github.com/lockbox/pd-ninja)|lockbox|Playdate Console RE utilities|2023-03-01|helper|python3|MIT |
-| [PE Anomaly Triage](https://github.com/y637F9QQ2x/pe-triage)|Kazuma Matsumoto|PE anomaly scoring and toolchain detection|2026-12-14|helper|python3|MIT |
-| [PE Rebuilder](https://github.com/y637F9QQ2x/pe-rebuilder)|Kazuma Matsumoto|Rebuild a PE file from a memory dump using its IAT|2026-12-14|helper|python3|MIT |
+| [PE Anomaly Triage](https://github.com/y637F9QQ2x/pe-triage)|Kazuma Matsumoto|PE anomaly scoring and toolchain detection|2026-12-15|helper|python3|MIT |
+| [PE Rebuilder](https://github.com/y637F9QQ2x/pe-rebuilder)|Kazuma Matsumoto|Rebuild a PE file from a memory dump using its IAT|2026-12-15|helper|python3|MIT |
 | [permap](https://github.com/redballoonsecurity/permap)|jepson2k, dannyp303|Supports loading .per files into Binary Ninja.|2024-12-18|helper|python3|Apache-2.0 |
 | [peutils](https://github.com/404d/peutils)|404'd|Binary Ninja plugin providing various niche utilities for working with PE binaries|2020-12-12|helper|python3|MIT |
 | [PIC16](https://github.com/RevPanda/binaryninja-pic16)|RevPanda|PIC16 architecture plugin for Binary Ninja|2026-09-04|architecture|python3|MIT |
@@ -203,8 +204,8 @@
 | [ptxNinja](https://github.com/seekbytes/ptxNinja)|seekbytes|CUDA based ptx architecture support|2026-03-06|architecture|python3|GPL v3 |
 | [Python bytecode](https://github.com/Njord0/BNPyc)|Njörd|Python bytecode (.pyc) support for Binary Ninja|2024-03-03|architecture, binaryview|python3|MIT |
 | [QSettings Viewer](https://github.com/psifertex/qsview)|Jordan Wiens|QSettings Viewer|2026-08-11|helper, ui|python3|MIT |
-| [Quick Actions](https://github.com/y637F9QQ2x/quick-actions)|Kazuma Matsumoto|Cycle constant displays, edit constants, step through variable uses|2026-12-14|helper|python3|MIT |
-| [Quick Rename](https://github.com/y637F9QQ2x/quick-rename)|Kazuma Matsumoto|Deterministic rule-based variable naming|2026-12-14|helper|python3|MIT |
+| [Quick Actions](https://github.com/y637F9QQ2x/quick-actions)|Kazuma Matsumoto|Cycle constant displays, edit constants, step through variable uses|2026-12-15|helper|python3|MIT |
+| [Quick Rename](https://github.com/y637F9QQ2x/quick-rename)|Kazuma Matsumoto|Deterministic rule-based variable naming|2026-12-15|helper|python3|MIT |
 | [recursion](https://github.com/zznop/bn-recursion)|zznop|Locate and annotate direct and indirect recursion|2020-07-22|helper|python3|MIT |
 | [Renesas M16C Architecture](https://github.com/whitequark/binja-m16c)|whitequark|A plugin providing the Renesas M16C architecture.|2020-01-19|architecture|python3|BSD-0-clause |
 | [Renesas V850 architecture plugin](https://github.com/tizmd/binja-v850)|Tomonori Izumida <tizmd@iij.ad.jp>|An architecture plugin for Renesas V850 series|2022-11-07|architecture|python3|MIT |
@@ -231,14 +232,14 @@
 | [Simple YARA Generator](https://github.com/1337-42/SimpleYaraBN)|Remco Sprooten|Generate YARA rules from selected assembly instructions with intelligent architecture-aware wildcarding. Features real-time preview, per-instruction wildcard control, and Capstone Engine integration for accurate opcode preservation across x86/x64, ARM/A...|2025-07-01|ui|python3|MIT |
 | [Sludge Content Sidebar](https://github.com/CouleeApps/sludge_content_sidebar)|Glenn Smith|Brainrot stimulator|2026-04-01|helper, ui|python3|MIT |
 | [Sourcery Pane](https://github.com/mechanicalnull/sourcery_pane)|mechanicalnull|Synchronized source code pane for debug binaries|2019-07-15|helper, ui|python2, python3|MIT |
-| [String Decoder](https://github.com/y637F9QQ2x/string-decoder)|Kazuma Matsumoto|Decrypt strings with built-in and custom ciphers|2026-12-14|helper|python3|MIT |
-| [String Recognizers](https://github.com/y637F9QQ2x/string-recognizers)|Kazuma Matsumoto|Finds Delphi, BSTR, UNICODE_STRING, std::string and stack strings, also in HLIL|2026-12-14|helper|python3|MIT |
-| [Struct Merge](https://github.com/y637F9QQ2x/struct-merge)|Kazuma Matsumoto|Merge duplicate structs with conflict resolution|2026-12-14|helper|python3|MIT |
+| [String Decoder](https://github.com/y637F9QQ2x/string-decoder)|Kazuma Matsumoto|Decrypt strings with built-in and custom ciphers|2026-12-15|helper|python3|MIT |
+| [String Recognizers](https://github.com/y637F9QQ2x/string-recognizers)|Kazuma Matsumoto|Finds Delphi, BSTR, UNICODE_STRING, std::string and stack strings, also in HLIL|2026-12-15|helper|python3|MIT |
+| [Struct Merge](https://github.com/y637F9QQ2x/struct-merge)|Kazuma Matsumoto|Merge duplicate structs with conflict resolution|2026-12-15|helper|python3|MIT |
 | [Swatch](https://github.com/psifertex/Swatch)|psifertex (original by lele394)|Browse, preview, and install themes from within Binary Ninja. Shows live linear and graph view previews before switching.|2026-08-20|ui|python3|MIT |
 | [Swift Analyzer](https://github.com/FFRI/binja-swift-analyzer)|Koh M. Nakagawa|Binary Ninja plugin for analyzing Swift binaries|2025-10-20|core, helper|python3|Apache License, Version 2.0 |
 | [Swift Demangler](https://github.com/saagarjha/binja-swift-demangler)|Saagar Jha|Demangles Swift functions.|2025-06-01|architecture, binaryview, core, helper, ui|python3|MIT |
 | [Switch Loader](https://github.com/EliseZeroTwo/Switch-Binja-Loader)|EliseZeroTwo|Loader for common Nintendo Switch binaries|2020-07-22|binaryview, helper|python3|ISC |
-| [Symbol Exporter](https://github.com/y637F9QQ2x/symbol-exporter)|Kazuma Matsumoto|Export names and types as ELF/DWARF symbols|2026-12-12|helper|python3|MIT |
+| [Symbol Exporter](https://github.com/y637F9QQ2x/symbol-exporter)|Kazuma Matsumoto|Export names and types as ELF/DWARF symbols|2026-12-15|helper|python3|MIT |
 | [Symgrate2 Plugin](https://github.com/travisgoodspeed/symgrate2-binja-plugin)|Travis Goodspeed|This is a client plugin for recovering symbols using the Symgrate2 server.|2021-09-11|helper|python3|MIT |
 | [Syscaller](https://github.com/carstein/Syscaller)|Michal Melewski|Decorate encountered syscalls with details like name and arguments|2019-07-15|helper|python3|MIT |
 | [Tag Team](https://github.com/psifertex/tagteam)|psifertex|Tags functions using emoji for a number of interesting characteristics|2021-03-12|helper|python3|Apache-2.0 |
@@ -248,7 +249,7 @@
 | [Translation Plugin](https://github.com/psifertex/translation-plugin)|psifertex|Translate strings and symbols|2025-09-26|helper|python3|MIT |
 | [Type Oxidizer](https://github.com/austinzwile/TypeOxidizer)|austinzwile / azw|TypeOxidizer converts the C-Style types in your HLIL / decompilation to their Rust equivalents for easier reading / interpretation and shorter decompilation.|2025-02-24|binaryview, helper, ui|python3|MIT |
 | [TypeLib Exporter](https://github.com/SmoothHacker/TypeLib-Exporter)|SmoothHacker|This plugin compiles exported functions and its corresponding types into a type library. Type libraries can also be applied to existing bndbs through this plugin.|2025-12-31|binaryview, helper, ui|python3|MIT |
-| [UPX Unpacker](https://github.com/y637F9QQ2x/upx-unpacker)|Kazuma Matsumoto|Unpack UPX-packed PE and ELF binaries|2026-12-14|helper|python3|MIT |
+| [UPX Unpacker](https://github.com/y637F9QQ2x/upx-unpacker)|Kazuma Matsumoto|Unpack UPX-packed PE and ELF binaries|2026-12-15|helper|python3|GPLv2 |
 | [VirusTotal Code Insights](https://github.com/txhaflaire/virustotal_code_insights)|thijs.xhaflaire|Analyze a function or highlighted code using VirusTotal Code Insights (Google Threat Intelligence).|2025-12-09|architecture, binaryview, core, helper, ui|python3|MIT |
 | [VMNDH-2k12 Architecture Plugin](https://github.com/verylazyguy/binaryninja-vmndh)|verylazyguy|A disassembler and lifter for the VMNDH-2k12 architecture.|2019-07-10|architecture|python2, python3|MIT |
 | [vt-binary-ninja-plugin](https://github.com/kevinmuoz/vt-binary-ninja-plugin)|Kevin Muñoz|Integrates VirusTotal's powerful analysis capabilities directly into your reverse engineering workflow.|2026-09-13|core, helper, ui|python3|Apache-2.0 |
@@ -257,12 +258,12 @@
 | [WASM Plugin](https://github.com/ivision-research/binjawa)|Meador Inge|This is a plugin for disassembling and lifting WASM images..|2020-06-30|architecture, binaryview|python3|MIT |
 | [Windows Driver Analyzer](https://github.com/shareef12/driveranalyzer)|shareef12|Find IRP dispatch routines and valid IOCTLs in a Windows kernel driver|2019-08-08|helper|python2, python3|MIT |
 | [Windows Ioctl Resolver](https://github.com/estr3llas/ioctl_resolver)|estr3llas|Resolves Windows IOCTLs from a local WDK|2026-03-04|helper, platform|python3|MIT |
-| [Windows Syscall Resolver](https://github.com/y637F9QQ2x/syscall-resolver)|Kazuma Matsumoto|Resolve direct and indirect NT syscalls by build|2026-12-14|helper|python3|MIT |
-| [Work List](https://github.com/y637F9QQ2x/work-list)|Kazuma Matsumoto|Structured analysis TODO tracker in BNDB|2026-12-14|helper, ui|python3|MIT |
+| [Windows Syscall Resolver](https://github.com/y637F9QQ2x/syscall-resolver)|Kazuma Matsumoto|Resolve direct and indirect NT syscalls by build|2026-12-15|helper|python3|MIT |
+| [Work List](https://github.com/y637F9QQ2x/work-list)|Kazuma Matsumoto|Structured analysis TODO tracker in BNDB|2026-12-15|helper, ui|python3|MIT |
 | [x64dbgbinja](https://github.com/x64dbg/x64dbgbinja)|x64dbg|Official x64dbg plugin for Binary Ninja.|2026-01-03|sync|python3|MIT |
 | [XNU Sysctl Hunter](https://github.com/xpcmdshell/SysctlHunter)|actae0n|XNU Sysctl Hunter is a tool for analyzing Kexts that will automatically identify, type, and tag sysctl OIDs, as well as correct the prototypes of their OID handler functions. It contains a Binary Ninja plugin action, as well as a headless script for cli...|2021-07-22|helper|python3|MIT |
 | [XProtect Remediator Analyzer](https://github.com/FFRI/binja-xpr-analyzer)|Koh M. Nakagawa|XProtect Remediator Analyzer is a plugin analyzing XProtect Remediator binaries.|2025-10-20|core, helper|python3|Apache version 2.0 |
-| [Xref Inspector](https://github.com/y637F9QQ2x/xref-inspector)|Kazuma Matsumoto|Cross-references classified by access type|2026-12-14|helper|python3|MIT |
+| [Xref Inspector](https://github.com/y637F9QQ2x/xref-inspector)|Kazuma Matsumoto|Cross-references classified by access type|2026-12-15|helper|python3|MIT |
 | [Xtensa Architecture Support and ESP8266 Loader](https://github.com/nicabi/binja-xtensa2)|Nicolae Binica|Xtensa Architecture Support and ESP8266 Image Loader|2025-08-30|architecture, binaryview|python3|MIT |
 | [YARA Scan](https://github.com/trib0r3/binja-yara)|trib0r3|YARA signatures|2020-05-26|binaryview, core|python3|MIT |
 | [μBlaze Architecture Plugin](https://github.com/amtal/microblaze)|amtal|Configurable soft core for Xilinx FPGAs.|2022-05-29|architecture|python3|MIT |
